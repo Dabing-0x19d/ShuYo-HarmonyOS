@@ -1,0 +1,47 @@
+{
+  "forms": [
+    {
+      "name": "week_schedule_card",
+      "displayName": "$string:week_card_display_name",
+      "description": "$string:week_card_desc",
+      "src": "./ets/widget/pages/WeekScheduleCard.ets",
+      "uiSyntax": "arkts",
+      "renderingMode": "fullColor",
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "00:05",
+      "updateDuration": 0,
+      "defaultDimension": "6*4",
+      "supportDimensions": [
+        "6*4"
+      ],
+      "formConfigAbility": "ability://EntryAbility",
+      "isDynamic": true,
+      "resizable": true,
+      "groupId": "1",
+      "metadata": []
+    },
+    {
+      "name": "day_schedule_card",
+      "displayName": "$string:day_card_display_name",
+      "description": "$string:day_card_desc",
+      "src": "./ets/widget/pages/DayScheduleCard.ets",
+      "uiSyntax": "arkts",
+      "renderingMode": "fullColor",
+      "isDefault": false,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "00:05",
+      "updateDuration": 0,
+      "defaultDimension": "2*4",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ],
+      "formConfigAbility": "ability://EntryAbility",
+      "isDynamic": true,
+      "resizable": true,
+      "groupId": "1",
+      "metadata": []
+    }
+  ]
+}

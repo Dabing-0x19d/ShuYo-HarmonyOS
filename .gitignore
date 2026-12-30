@@ -1,0 +1,72 @@
+# Dependencies
+**/node_modules/
+**/oh_modules/
+**/.ohpm/
+
+# HarmonyOS / DevEco / hvigor build outputs & caches
+**/build/
+**/.cxx/
+**/.hvigor/
+**/.deveco/
+**/.preview/
+**/.test/
+/.appanalyzer/
+**/BuildProfile.ets
+*.hap
+*.hsp
+*.har
+*.app
+*.hbc
+*.abc
+*.prof
+*.hprof
+*.dSYM/
+
+# Signing certificates, profiles & secrets (NEVER commit)
+/build-profile.json5
+/material/
+**/agconnect-services.json
+*.p12
+*.cer
+*.csr
+*.p7b
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.secret
+*.mobileprovision
+.env
+.env.*
+
+# AI coding agent & tool directories
+.gemini/
+.antigravity/
+.agent/
+.agents/
+.claude/
+.cursor/
+.codex/
+.windsurf/
+.opencode/
+
+# IDE & local environment
+**/local.properties
+/.idea/
+/.vscode/
+/.clangd
+/.clang-format
+/.clang-tidy
+*.iml
+
+# Logs, temp & OS files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

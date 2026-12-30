@@ -1,0 +1,24 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    {
+      "name": "radius_card",
+      "value": "24vp"
+    },
+    {
+      "name": "radius_item",
+      "value": "16vp"
+    },
+    {
+      "name": "radius_pill",
+      "value": "20vp"
+    },
+    {
+      "name": "radius_chip",
+      "value": "12vp"
+    }
+  ]
+}

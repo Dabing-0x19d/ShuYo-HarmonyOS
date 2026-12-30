@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShuYo · 课程表实况窗 UX 设计图</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --panel: #ffffff;
+      --border: rgba(15, 23, 42, 0.08);
+      --text: #0f172a;
+      --sub: #64748b;
+      --brand: #1668dc;
+      --brand-d: #0f4fb3;
+      --blue: #1668dc;
+      --teal: #0d9488;
+      --amber: #d97706;
+      --green: #059669;
+      --card: rgba(255, 255, 255, 0.96);
+      --track: rgba(15, 23, 42, 0.08);
+      --stage: linear-gradient(150deg, #0d1f3d, #1e3358);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 20px;
+    }
+
+    .top-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #1668dc, #3b82f6);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-title h1 { font-size: 17px; font-weight: 700; }
+    .top-title p { font-size: 12px; color: var(--sub); margin-top: 2px; }
+
+    .tabs { display: flex; gap: 6px; }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+    .scene {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px 20px;
+    }
+    .scene.hidden { display: none; }
+
+    .scene-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .scene-head h2 {
+      font-size: 15.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(22, 104, 220, 0.12);
+      color: var(--brand-d);
+    }
+    .badge.teal { background: rgba(13, 148, 136, 0.12); color: var(--teal); }
+
+    .scene-rule {
+      font-size: 12px;
+      color: var(--sub);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 860px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+
+    .node {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .node-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .node-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.06);
+      color: var(--sub);
+    }
+    .node-tag.alert { background: rgba(217, 119, 6, 0.14); color: var(--amber); }
+    .node-tag.done { background: rgba(5, 150, 105, 0.14); color: var(--green); }
+    .node-tag.live { background: rgba(22, 104, 220, 0.12); color: var(--blue); }
+
+    /* 状态栏胶囊 */
+    .bar {
+      background: #111318;
+      border-radius: 12px;
+      padding: 7px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #fff;
+      font-size: 11px;
+    }
+
+    .bar-l { display: flex; align-items: center; gap: 7px; font-weight: 600; }
+
+    .cap {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 21px;
+      padding: 0 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #fff;
+    }
+    .cap.blue { background: linear-gradient(90deg, #1668dc, #3b82f6); }
+    .cap.teal { background: linear-gradient(90deg, #0d9488, #14b8a6); }
+    .cap.amber { background: linear-gradient(90deg, #d97706, #f59e0b); }
+    .cap.green { background: linear-gradient(90deg, #059669, #10b981); }
+
+    /* 锁屏 / 通知卡片 */
+    .stage {
+      background: var(--stage);
+      border-radius: 16px;
+      padding: 11px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 12px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .fixed {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .mini-logo {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #1668dc, #3b82f6);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .mini-logo.teal { background: linear-gradient(135deg, #0d9488, #14b8a6); }
+
+    .txt { min-width: 0; flex: 1; }
+    .t1 { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .t2 { font-size: 11.5px; color: var(--sub); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .pill.blue { background: rgba(22, 104, 220, 0.12); color: var(--blue); }
+    .pill.teal { background: rgba(13, 148, 136, 0.12); color: var(--teal); }
+    .pill.amber { background: rgba(217, 119, 6, 0.14); color: var(--amber); }
+    .pill.green { background: rgba(5, 150, 105, 0.14); color: var(--green); }
+
+    .track {
+      height: 5px;
+      background: var(--track);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .fill { height: 100%; border-radius: 999px; }
+    .fill.blue { background: linear-gradient(90deg, #1668dc, #3b82f6); }
+    .fill.teal { background: linear-gradient(90deg, #0d9488, #14b8a6); }
+    .fill.amber { background: #f59e0b; }
+    .fill.green { background: #10b981; }
+
+    .sched {
+      background: #f3f6fb;
+      border-radius: 12px;
+      padding: 8px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .sched-t { font-size: 17px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .sched-l { font-size: 10.5px; color: var(--sub); }
+    .sched-m { flex: 1; text-align: center; font-size: 10.5px; font-weight: 600; color: var(--blue); }
+    .sched-m .track { height: 3px; margin-top: 4px; }
+
+    .actions {
+      display: flex;
+      gap: 6px;
+    }
+    .btn {
+      flex: 1;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 9px;
+      background: #e8f1ff;
+      color: var(--brand-d);
+    }
+    .btn.ghost {
+      background: #f1f5f9;
+      color: var(--sub);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="top-title">
+        <div class="logo">SY</div>
+        <div>
+          <h1>ShuYo · 课程表实况窗 UX 设计图</h1>
+          <p>联动课程表「课前 15 分钟提醒」与图书馆预约 · 后台胶囊/卡片常驻展示 · 单次时长 &lt; 8 小时</p>
+        </div>
+      </div>
+      <div class="tabs">
+        <button class="tab active" id="tAll" onclick="setMode('all')">全部</button>
+        <button class="tab" id="tCourse" onclick="setMode('course')">课程表 SCHEDULE</button>
+        <button class="tab" id="tLib" onclick="setMode('lib')">图书馆预约</button>
+      </div>
+    </div>
+
+    <!-- 场景 1：课程表上课日程 -->
+    <section class="scene" id="sCourse">
+      <div class="scene-head">
+        <h2>场景一：课程表上课日程提醒 <span class="badge">SCHEDULE</span></h2>
+        <span class="scene-rule">开启「课前 15 分钟提醒」→ 按「即将上课 → 上课进行中 → 本节已结束」状态流转 → 点击直达课表详情</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="node">
+          <div class="node-head"><span>1. 即将上课</span><span class="node-tag alert">课前 15 分钟</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>07:45</span><span class="cap amber">15分后 · AJ102</span></div>
+            <span>5G 95%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo">SY</div>
+                  <div class="txt">
+                    <div class="t1">即将上课 · 15分钟后</div>
+                    <div class="t2">高等数学(一) · 宝山校区 AJ102</div>
+                  </div>
+                </div>
+                <span class="pill amber">即将开始</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">08:00</div><div class="sched-l">第1节</div></div>
+                <div class="sched-m" style="color:#d97706">第1-2节 · 90分钟<div class="track"><div class="fill amber" style="width:15%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">09:40</div><div class="sched-l">第2节</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="node">
+          <div class="node-head"><span>2. 上课进行中</span><span class="node-tag live">实时进度</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>08:50</span><span class="cap blue">▶ 上课中 · 剩50分</span></div>
+            <span>Wi-Fi 93%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo">SY</div>
+                  <div class="txt">
+                    <div class="t1">正在上课 · 剩 50 分钟</div>
+                    <div class="t2">高等数学(一) · 宝山校区 AJ102</div>
+                  </div>
+                </div>
+                <span class="pill blue">进行中</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">08:00</div><div class="sched-l">已开课</div></div>
+                <div class="sched-m">进度 50%<div class="track"><div class="fill blue" style="width:50%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">09:40</div><div class="sched-l">下课</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="node">
+          <div class="node-head"><span>3. 本节已结束</span><span class="node-tag done">自动收起</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>09:40</span><span class="cap green">✓ 已下课</span></div>
+            <span>Wi-Fi 91%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo">SY</div>
+                  <div class="txt">
+                    <div class="t1">本节课程已结束</div>
+                    <div class="t2">下节：大学英语(三) · 10:00 AJ205</div>
+                  </div>
+                </div>
+                <span class="pill green">已结束</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">08:00</div><div class="sched-l">第1节</div></div>
+                <div class="sched-m" style="color:#059669">已下课<div class="track"><div class="fill green" style="width:100%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">09:40</div><div class="sched-l">第2节</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 场景 2：图书馆座位预约 -->
+    <section class="scene" id="sLib">
+      <div class="scene-head">
+        <h2>场景二：图书馆座位预约与签到 <span class="badge teal">SCHEDULE</span></h2>
+        <span class="scene-rule">预约成功生成实况窗 → 「待签到倒计时 → 入座使用中 → 已签退」→ 卡片内置快捷签到/退座</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="node">
+          <div class="node-head"><span>1. 预约待签到</span><span class="node-tag alert">超时释放提醒</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>13:45</span><span class="cap amber">待签到 · 剩15分</span></div>
+            <span>5G 90%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo teal">图</div>
+                  <div class="txt">
+                    <div class="t1">待签到 · 剩 15 分钟</div>
+                    <div class="t2">宝山本部馆 3F 西区 · 042 号座</div>
+                  </div>
+                </div>
+                <span class="pill amber">待签到</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">14:00</div><div class="sched-l">预约开始</div></div>
+                <div class="sched-m" style="color:#d97706">请在15分内签到<div class="track"><div class="fill amber" style="width:25%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">18:00</div><div class="sched-l">结束</div></div>
+              </div>
+              <div class="actions">
+                <div class="btn">快捷签到</div>
+                <div class="btn ghost">取消预约</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="node">
+          <div class="node-head"><span>2. 入座使用中</span><span class="node-tag live">实时状态</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>15:20</span><span class="cap teal">✓ 使用中 · 042座</span></div>
+            <span>Wi-Fi 88%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo teal">图</div>
+                  <div class="txt">
+                    <div class="t1">入座学习中 · 042 号座</div>
+                    <div class="t2">宝山本部馆 3F 西区 · 剩 2h40m</div>
+                  </div>
+                </div>
+                <span class="pill teal">使用中</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">14:00</div><div class="sched-l">已签到</div></div>
+                <div class="sched-m" style="color:#0d9488">已学习 33%<div class="track"><div class="fill teal" style="width:33%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">18:00</div><div class="sched-l">结束</div></div>
+              </div>
+              <div class="actions">
+                <div class="btn ghost">暂离座位</div>
+                <div class="btn">快捷退座</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="node">
+          <div class="node-head"><span>3. 已签退 / 结束</span><span class="node-tag done">自动收起</span></div>
+          <div class="bar">
+            <div class="bar-l"><span>18:00</span><span class="cap green">✓ 已退座</span></div>
+            <span>5G 84%</span>
+          </div>
+          <div class="stage">
+            <div class="card">
+              <div class="row">
+                <div class="fixed">
+                  <div class="mini-logo teal">图</div>
+                  <div class="txt">
+                    <div class="t1">本次自习已签退</div>
+                    <div class="t2">宝山本部馆 3F · 共计学习 4 小时</div>
+                  </div>
+                </div>
+                <span class="pill green">已结束</span>
+              </div>
+              <div class="sched">
+                <div><div class="sched-t">14:00</div><div class="sched-l">开始</div></div>
+                <div class="sched-m" style="color:#059669">已完成<div class="track"><div class="fill green" style="width:100%"></div></div></div>
+                <div style="text-align:right"><div class="sched-t">18:00</div><div class="sched-l">退座</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function setMode(m) {
+      document.getElementById('tAll').classList.toggle('active', m === 'all');
+      document.getElementById('tCourse').classList.toggle('active', m === 'course');
+      document.getElementById('tLib').classList.toggle('active', m === 'lib');
+      document.getElementById('sCourse').classList.toggle('hidden', m === 'lib');
+      document.getElementById('sLib').classList.toggle('hidden', m === 'course');
+    }
+  </script>
+</body>
+</html>

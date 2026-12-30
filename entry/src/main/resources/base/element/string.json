@@ -1,0 +1,3036 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ShuYo 鸿蒙原生校园助手"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "专为 SHUer 设计的沉浸光感校园一站式应用"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ShuYo"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "ShuYo日程卡片"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "提供周日程网格卡片与今日日程列表卡片"
+    },
+    {
+      "name": "week_card_display_name",
+      "value": "周日程 · 网格"
+    },
+    {
+      "name": "week_card_desc",
+      "value": "网格全景展示本周课程表，支持切周与直达网格日程"
+    },
+    {
+      "name": "day_card_display_name",
+      "value": "今日日程 · 列表"
+    },
+    {
+      "name": "day_card_desc",
+      "value": "列表展示今日课程安排，支持刷新与直达列表日程"
+    },
+    {
+      "name": "perm_approx_location_reason",
+      "value": "用于在校园地图中定位当前位置与计算到校园地标的路线"
+    },
+    {
+      "name": "perm_location_reason",
+      "value": "用于在校园地图中精确定位当前位置与提供导航引导"
+    },
+    {
+      "name": "app_short_name",
+      "value": "SHU友"
+    },
+    {
+      "name": "shu_university",
+      "value": "上海大学"
+    },
+    {
+      "name": "default_student_name",
+      "value": "用户1"
+    },
+    {
+      "name": "default_graduate_name",
+      "value": "用户1"
+    },
+    {
+      "name": "material_adaptive",
+      "value": "自适应"
+    },
+    {
+      "name": "material_exquisite",
+      "value": "高算力（精美）"
+    },
+    {
+      "name": "material_gentle",
+      "value": "中算力（轻柔）"
+    },
+    {
+      "name": "material_smooth",
+      "value": "低算力（流畅）"
+    },
+    {
+      "name": "material_hds_supported",
+      "value": "HDS 沉浸支持"
+    },
+    {
+      "name": "material_hds_fallback",
+      "value": "HDS 流畅降级"
+    },
+    {
+      "name": "material_ark_fallback",
+      "value": "标准背景降级"
+    },
+    {
+      "name": "palette_shu_blue",
+      "value": "上大湖蓝"
+    },
+    {
+      "name": "palette_panhe_teal",
+      "value": "泮池青碧"
+    },
+    {
+      "name": "palette_crimson_maple",
+      "value": "菊韵绛红"
+    },
+    {
+      "name": "palette_starry_indigo",
+      "value": "星夜靛紫"
+    },
+    {
+      "name": "theme_color_studio",
+      "value": "主题颜色"
+    },
+    {
+      "name": "weekday_short_mon",
+      "value": "一"
+    },
+    {
+      "name": "weekday_short_tue",
+      "value": "二"
+    },
+    {
+      "name": "weekday_short_wed",
+      "value": "三"
+    },
+    {
+      "name": "weekday_short_thu",
+      "value": "四"
+    },
+    {
+      "name": "weekday_short_fri",
+      "value": "五"
+    },
+    {
+      "name": "weekday_short_sat",
+      "value": "六"
+    },
+    {
+      "name": "weekday_short_sun",
+      "value": "日"
+    },
+    {
+      "name": "weekday_prefix_fmt",
+      "value": "周%s"
+    },
+    {
+      "name": "weekday_mon",
+      "value": "周一"
+    },
+    {
+      "name": "weekday_tue",
+      "value": "周二"
+    },
+    {
+      "name": "weekday_wed",
+      "value": "周三"
+    },
+    {
+      "name": "weekday_thu",
+      "value": "周四"
+    },
+    {
+      "name": "weekday_fri",
+      "value": "周五"
+    },
+    {
+      "name": "weekday_sat",
+      "value": "周六"
+    },
+    {
+      "name": "weekday_sun",
+      "value": "周日"
+    },
+    {
+      "name": "weekday_full_mon",
+      "value": "星期一"
+    },
+    {
+      "name": "weekday_full_tue",
+      "value": "星期二"
+    },
+    {
+      "name": "weekday_full_wed",
+      "value": "星期三"
+    },
+    {
+      "name": "weekday_full_thu",
+      "value": "星期四"
+    },
+    {
+      "name": "weekday_full_fri",
+      "value": "星期五"
+    },
+    {
+      "name": "weekday_full_sat",
+      "value": "星期六"
+    },
+    {
+      "name": "weekday_full_sun",
+      "value": "星期日"
+    },
+    {
+      "name": "today_short",
+      "value": "今"
+    },
+    {
+      "name": "day_today",
+      "value": "今天"
+    },
+    {
+      "name": "day_tomorrow",
+      "value": "明天"
+    },
+    {
+      "name": "day_after_tomorrow",
+      "value": "后天"
+    },
+    {
+      "name": "today_weekday_fmt",
+      "value": "今日（周%s）"
+    },
+    {
+      "name": "month_day_weekday_fmt",
+      "value": "%d月%d日（周%s）"
+    },
+    {
+      "name": "week_num_fmt",
+      "value": "第 %d 周"
+    },
+    {
+      "name": "weeks_range_fmt",
+      "value": "%s-%s周"
+    },
+    {
+      "name": "weeks_1_16",
+      "value": "1-16周"
+    },
+    {
+      "name": "section_header",
+      "value": "节次"
+    },
+    {
+      "name": "section_single_fmt",
+      "value": "第 %d 节"
+    },
+    {
+      "name": "section_range_fmt",
+      "value": "第 %d-%d 节"
+    },
+    {
+      "name": "section_range_short_fmt",
+      "value": "%d-%d节"
+    },
+    {
+      "name": "section_time_fmt",
+      "value": "第 %d-%d 节 · %s"
+    },
+    {
+      "name": "section_span_fmt",
+      "value": "第 %d-%d 节 · %s - %s"
+    },
+    {
+      "name": "course_count_fmt",
+      "value": "%d 节"
+    },
+    {
+      "name": "credit_fmt",
+      "value": "%s 学分"
+    },
+    {
+      "name": "seat_count_fmt",
+      "value": "%d 座"
+    },
+    {
+      "name": "seat_no_fmt",
+      "value": "%s 号"
+    },
+    {
+      "name": "greeting_late_night",
+      "value": "夜深了，注意休息"
+    },
+    {
+      "name": "greeting_morning",
+      "value": "早上好，祝今日顺心"
+    },
+    {
+      "name": "greeting_noon",
+      "value": "中午好，记得按时用餐"
+    },
+    {
+      "name": "greeting_afternoon",
+      "value": "下午好，学习加油"
+    },
+    {
+      "name": "greeting_evening",
+      "value": "晚上好，泮池星光相伴"
+    },
+    {
+      "name": "banner_student_fmt",
+      "value": "%s · %s · %s"
+    },
+    {
+      "name": "banner_demo_fmt",
+      "value": "演示模式 · %s"
+    },
+    {
+      "name": "system_undergrad",
+      "value": "本科生"
+    },
+    {
+      "name": "system_graduate",
+      "value": "研究生"
+    },
+    {
+      "name": "webvpn_label",
+      "value": "WebVPN"
+    },
+    {
+      "name": "direct_connect_label",
+      "value": "直连"
+    },
+    {
+      "name": "webvpn_auto_fallback",
+      "value": "WebVPN 自动回退"
+    },
+    {
+      "name": "campus_direct_connect",
+      "value": "校内直连"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_rate",
+      "value": "课评"
+    },
+    {
+      "name": "tab_reminder",
+      "value": "提醒"
+    },
+    {
+      "name": "tab_progress",
+      "value": "学业"
+    },
+    {
+      "name": "tab_schedule",
+      "value": "日程"
+    },
+    {
+      "name": "nav_home_board",
+      "value": "首页看板"
+    },
+    {
+      "name": "nav_rate_square",
+      "value": "课评广场"
+    },
+    {
+      "name": "nav_reminder_center",
+      "value": "提醒中心"
+    },
+    {
+      "name": "nav_academic_progress",
+      "value": "学业修读"
+    },
+    {
+      "name": "nav_course_schedule",
+      "value": "课程日程"
+    },
+    {
+      "name": "nav_campus_services",
+      "value": "校园服务"
+    },
+    {
+      "name": "nav_classroom_query",
+      "value": "空教室查询"
+    },
+    {
+      "name": "nav_library_booking",
+      "value": "图书馆预约"
+    },
+    {
+      "name": "nav_announcements",
+      "value": "通知公告"
+    },
+    {
+      "name": "nav_campus_map",
+      "value": "校园地图"
+    },
+    {
+      "name": "nav_academic_calendar",
+      "value": "教学校历"
+    },
+    {
+      "name": "nav_schedule_share",
+      "value": "课表分享与对比"
+    },
+    {
+      "name": "nav_tips_and_notices",
+      "value": "通知与使用提示"
+    },
+    {
+      "name": "nav_campus_card_bills",
+      "value": "校园卡账单"
+    },
+    {
+      "name": "nav_otp_token",
+      "value": "动态口令"
+    },
+    {
+      "name": "nav_settings",
+      "value": "设置"
+    },
+    {
+      "name": "today_schedule_fmt",
+      "value": "今日课表 · %s"
+    },
+    {
+      "name": "no_course_today",
+      "value": "今日暂无课程安排"
+    },
+    {
+      "name": "no_course_this_week",
+      "value": "本周暂无排课"
+    },
+    {
+      "name": "widget_today_header",
+      "value": "今日日程"
+    },
+    {
+      "name": "widget_today_prefix",
+      "value": "今日日程 · "
+    },
+    {
+      "name": "widget_today_short_prefix",
+      "value": "今日 "
+    },
+    {
+      "name": "widget_today_header_fmt",
+      "value": "今日日程 · %s"
+    },
+    {
+      "name": "widget_week_title",
+      "value": "周日程"
+    },
+    {
+      "name": "widget_week_subtitle_fmt",
+      "value": "%s · %d 节"
+    },
+    {
+      "name": "widget_non_current_prefix",
+      "value": "[非本周]%s"
+    },
+    {
+      "name": "default_term_label",
+      "value": "2026-2027 秋"
+    },
+    {
+      "name": "campus_baoshan",
+      "value": "宝山主区"
+    },
+    {
+      "name": "campus_yanchang",
+      "value": "延长校区"
+    },
+    {
+      "name": "campus_jiading",
+      "value": "嘉定校区"
+    },
+    {
+      "name": "building_all",
+      "value": "全部教学楼"
+    },
+    {
+      "name": "building_aj",
+      "value": "AJ楼"
+    },
+    {
+      "name": "building_bj",
+      "value": "BJ楼"
+    },
+    {
+      "name": "building_cj",
+      "value": "CJ楼"
+    },
+    {
+      "name": "building_dj",
+      "value": "DJ楼"
+    },
+    {
+      "name": "building_ej",
+      "value": "EJ楼"
+    },
+    {
+      "name": "building_j",
+      "value": "J楼"
+    },
+    {
+      "name": "section_opt_now",
+      "value": "当前空闲（第1-2节）"
+    },
+    {
+      "name": "section_opt_1_2",
+      "value": "上午 1-2 节 (08:00-09:40)"
+    },
+    {
+      "name": "section_opt_3_4",
+      "value": "上午 3-4 节 (10:00-11:40)"
+    },
+    {
+      "name": "section_opt_5_6",
+      "value": "下午 5-6 节 (13:00-14:40)"
+    },
+    {
+      "name": "section_opt_7_8",
+      "value": "下午 7-8 节 (15:00-16:40)"
+    },
+    {
+      "name": "section_opt_9_10",
+      "value": "晚上 9-10 节 (18:00-19:40)"
+    },
+    {
+      "name": "section_opt_11_12",
+      "value": "晚上 11-12 节 (20:00-21:40)"
+    },
+    {
+      "name": "room_type_all",
+      "value": "全部类型"
+    },
+    {
+      "name": "room_type_normal",
+      "value": "普通教室"
+    },
+    {
+      "name": "room_type_study",
+      "value": "自修教室"
+    },
+    {
+      "name": "room_type_smart",
+      "value": "智慧教室"
+    },
+    {
+      "name": "college_all",
+      "value": "全部学院"
+    },
+    {
+      "name": "college_cs",
+      "value": "计算机学院"
+    },
+    {
+      "name": "college_sci",
+      "value": "理学院"
+    },
+    {
+      "name": "college_basic",
+      "value": "公共基础教学部"
+    },
+    {
+      "name": "college_marx",
+      "value": "马克思主义学院"
+    },
+    {
+      "name": "rate_sort_score",
+      "value": "综合评分榜"
+    },
+    {
+      "name": "rate_sort_count",
+      "value": "评价人数最多"
+    },
+    {
+      "name": "rate_sort_grading",
+      "value": "给分友好优先"
+    },
+    {
+      "name": "lib_venue_main",
+      "value": "校本部图书馆"
+    },
+    {
+      "name": "lib_venue_24h",
+      "value": "24H学习空间"
+    },
+    {
+      "name": "lib_venue_yanchang_smart",
+      "value": "延长智能中心"
+    },
+    {
+      "name": "lib_venue_sci_art",
+      "value": "科学与艺术中心"
+    },
+    {
+      "name": "lib_venue_qwc",
+      "value": "钱伟长图书馆"
+    },
+    {
+      "name": "lib_venue_jiading",
+      "value": "嘉定联合馆"
+    },
+    {
+      "name": "lib_venue_wenhui",
+      "value": "延长文荟馆"
+    },
+    {
+      "name": "lib_area_main_e2",
+      "value": "二楼东侧阅览区"
+    },
+    {
+      "name": "lib_area_main_w2",
+      "value": "二楼西侧阅览区"
+    },
+    {
+      "name": "lib_area_main_s3",
+      "value": "三楼静修区"
+    },
+    {
+      "name": "lib_area_24h_a",
+      "value": "学习空间 A 区"
+    },
+    {
+      "name": "lib_area_24h_b",
+      "value": "学习空间 B 区"
+    },
+    {
+      "name": "lib_area_yc_smart",
+      "value": "智能中心自修区"
+    },
+    {
+      "name": "lib_area_sci_art",
+      "value": "科学与艺术阅览区"
+    },
+    {
+      "name": "lib_area_qwc_outer",
+      "value": "四楼外圈环廊"
+    },
+    {
+      "name": "lib_area_qwc_inner",
+      "value": "四楼内圈研讨区"
+    },
+    {
+      "name": "lib_area_jd_1",
+      "value": "一楼自修室"
+    },
+    {
+      "name": "lib_area_jd_2",
+      "value": "二楼文科阅览区"
+    },
+    {
+      "name": "lib_area_wh_b",
+      "value": "文荟馆 B 区"
+    },
+    {
+      "name": "lib_area_wh_c",
+      "value": "文荟馆 C 区"
+    },
+    {
+      "name": "lib_slot_today_1",
+      "value": "今日 08:30 - 11:30"
+    },
+    {
+      "name": "lib_slot_today_2",
+      "value": "今日 13:00 - 16:00"
+    },
+    {
+      "name": "lib_slot_today_3",
+      "value": "今日 16:30 - 19:30"
+    },
+    {
+      "name": "lib_slot_today_4",
+      "value": "今日 19:00 - 22:00"
+    },
+    {
+      "name": "lib_slot_tomorrow_1",
+      "value": "明日 08:30 - 11:30"
+    },
+    {
+      "name": "lib_status_booked",
+      "value": "已预约"
+    },
+    {
+      "name": "lib_status_pending_checkin",
+      "value": "待签到"
+    },
+    {
+      "name": "lib_status_in_use",
+      "value": "使用中"
+    },
+    {
+      "name": "lib_status_cancelled",
+      "value": "已取消"
+    },
+    {
+      "name": "lib_status_checked_out",
+      "value": "已退座"
+    },
+    {
+      "name": "lib_status_ended",
+      "value": "已结束"
+    },
+    {
+      "name": "lib_status_maint",
+      "value": "维护中"
+    },
+    {
+      "name": "lib_status_avail",
+      "value": "可预约"
+    },
+    {
+      "name": "lib_status_my_booked",
+      "value": "我已约"
+    },
+    {
+      "name": "status_normal",
+      "value": "正常"
+    },
+    {
+      "name": "live_calendar_default_title",
+      "value": "2026-2027 学年校历"
+    },
+    {
+      "name": "default_college_cs",
+      "value": "学院1"
+    },
+    {
+      "name": "default_major_cs",
+      "value": "专业1"
+    },
+    {
+      "name": "custom_label",
+      "value": "自定义"
+    },
+    {
+      "name": "manual_add_label",
+      "value": "手动添加"
+    },
+    {
+      "name": "grading_generous",
+      "value": "给分宽松"
+    },
+    {
+      "name": "grading_fair",
+      "value": "给分合理"
+    },
+    {
+      "name": "grading_strict",
+      "value": "要求严格"
+    },
+    {
+      "name": "progress_status_all",
+      "value": "全部状态"
+    },
+    {
+      "name": "progress_status_passed",
+      "value": "已通过"
+    },
+    {
+      "name": "progress_status_ongoing",
+      "value": "修读中"
+    },
+    {
+      "name": "progress_status_unstarted",
+      "value": "未修读"
+    },
+    {
+      "name": "calendar_this_year",
+      "value": "本学年校历"
+    },
+    {
+      "name": "calendar_undergrad_title",
+      "value": "本科生院校历"
+    },
+    {
+      "name": "calendar_synced_fmt",
+      "value": "已同步：%s"
+    },
+    {
+      "name": "calendar_fallback_local",
+      "value": "暂不可达，已展示本地校历"
+    },
+    {
+      "name": "calendar_archive_title",
+      "value": "往年校历归档"
+    },
+    {
+      "name": "calendar_online_badge",
+      "value": "官网在线"
+    },
+    {
+      "name": "calendar_sync_btn",
+      "value": "同步官网"
+    },
+    {
+      "name": "calendar_milestones_title",
+      "value": "学期关键节点"
+    },
+    {
+      "name": "calendar_refresh_menu",
+      "value": "刷新校历"
+    },
+    {
+      "name": "ann_my_followed",
+      "value": "我的关注"
+    },
+    {
+      "name": "ann_all_sources",
+      "value": "全部来源"
+    },
+    {
+      "name": "ann_manage_follow",
+      "value": "管理关注"
+    },
+    {
+      "name": "ann_read",
+      "value": "已读"
+    },
+    {
+      "name": "ann_unread",
+      "value": "未读"
+    },
+    {
+      "name": "ann_mark_all_read",
+      "value": "全部已读"
+    },
+    {
+      "name": "ann_marked_all_read_msg",
+      "value": "已全部标记为已读"
+    },
+    {
+      "name": "ann_refresh_menu",
+      "value": "刷新公告"
+    },
+    {
+      "name": "ann_fetched_fmt",
+      "value": "已拉取 %d 条最新公告"
+    },
+    {
+      "name": "ann_showing_cache",
+      "value": "当前展示本地缓存"
+    },
+    {
+      "name": "map_cat_all",
+      "value": "全部分类"
+    },
+    {
+      "name": "map_cat_building",
+      "value": "教学楼"
+    },
+    {
+      "name": "map_cat_library",
+      "value": "图书馆"
+    },
+    {
+      "name": "map_cat_canteen",
+      "value": "食堂"
+    },
+    {
+      "name": "map_cat_life",
+      "value": "生活服务"
+    },
+    {
+      "name": "map_cat_landmark",
+      "value": "地标"
+    },
+    {
+      "name": "map_search_placeholder",
+      "value": "搜索教学楼、图书馆、食堂或校门..."
+    },
+    {
+      "name": "map_campus_prefix",
+      "value": "校区"
+    },
+    {
+      "name": "map_place_count_fmt",
+      "value": "%d 处"
+    },
+    {
+      "name": "map_empty_result",
+      "value": "未找到匹配的校园地点"
+    },
+    {
+      "name": "map_locate_btn",
+      "value": "定位"
+    },
+    {
+      "name": "classroom_title",
+      "value": "空教室"
+    },
+    {
+      "name": "classroom_result_fmt",
+      "value": "空闲教室（%d 间）"
+    },
+    {
+      "name": "classroom_live_online",
+      "value": "实时在线"
+    },
+    {
+      "name": "classroom_refresh_direct",
+      "value": "刷新直连"
+    },
+    {
+      "name": "classroom_empty_result",
+      "value": "当前筛选条件下暂无空闲教室"
+    },
+    {
+      "name": "classroom_item_detail_fmt",
+      "value": "%s · %s · %d 座"
+    },
+    {
+      "name": "classroom_status_free",
+      "value": "空闲"
+    },
+    {
+      "name": "classroom_status_occupied",
+      "value": "已占用"
+    },
+    {
+      "name": "classroom_refresh_menu",
+      "value": "刷新教室"
+    },
+    {
+      "name": "home_today_courses",
+      "value": "今日课程"
+    },
+    {
+      "name": "home_campus_card",
+      "value": "校园卡"
+    },
+    {
+      "name": "home_card_status_fmt",
+      "value": "状态%s"
+    },
+    {
+      "name": "home_otp_refresh_fmt",
+      "value": "%ds 后刷新"
+    },
+    {
+      "name": "home_campus_announcements",
+      "value": "校园公告"
+    },
+    {
+      "name": "home_all_btn",
+      "value": "全部"
+    },
+    {
+      "name": "home_room_count_fmt",
+      "value": "%d 间"
+    },
+    {
+      "name": "home_booking_count_fmt",
+      "value": "%d 条"
+    },
+    {
+      "name": "home_badge_online",
+      "value": "在线"
+    },
+    {
+      "name": "home_badge_calendar",
+      "value": "校历"
+    },
+    {
+      "name": "home_badge_share",
+      "value": "加课/空档"
+    },
+    {
+      "name": "home_badge_guide",
+      "value": "指南"
+    },
+    {
+      "name": "home_account_btn",
+      "value": "账号"
+    },
+    {
+      "name": "home_login_btn",
+      "value": "登录"
+    },
+    {
+      "name": "sheet_ann_sources_title",
+      "value": "关注来源管理"
+    },
+    {
+      "name": "sheet_lib_reserve_title",
+      "value": "图书馆座位预约"
+    },
+    {
+      "name": "sheet_lib_selected_seat_fmt",
+      "value": "已选 %s 号位"
+    },
+    {
+      "name": "sheet_lib_my_bookings_title",
+      "value": "我的图书馆预约"
+    },
+    {
+      "name": "sheet_lib_my_bookings_sub",
+      "value": "查看或取消当前预约"
+    },
+    {
+      "name": "sheet_login_title",
+      "value": "校园账号登录"
+    },
+    {
+      "name": "sheet_login_sub",
+      "value": "企业微信扫码 · 统一身份认证"
+    },
+    {
+      "name": "sheet_card_student_fmt",
+      "value": "学号 %s"
+    },
+    {
+      "name": "sheet_otp_sub",
+      "value": "每 30 秒自动轮换"
+    },
+    {
+      "name": "lib_seat_status_title",
+      "value": "座位状态"
+    },
+    {
+      "name": "lib_my_bookings_btn",
+      "value": "我的预约"
+    },
+    {
+      "name": "lib_refresh_seats",
+      "value": "刷新座位"
+    },
+    {
+      "name": "login_two_step_title",
+      "value": "二次验证"
+    },
+    {
+      "name": "login_sms_code",
+      "value": "短信验证码"
+    },
+    {
+      "name": "login_need_two_step_title",
+      "value": "需要二次验证"
+    },
+    {
+      "name": "login_need_two_step_msg",
+      "value": "请选择验证方式并发送验证码"
+    },
+    {
+      "name": "login_success_title",
+      "value": "登录成功"
+    },
+    {
+      "name": "login_success_sync_fmt",
+      "value": "%s · 校园卡已同步"
+    },
+    {
+      "name": "login_logged_out_title",
+      "value": "已退出登录"
+    },
+    {
+      "name": "login_logged_out_msg",
+      "value": "当前已切换回演示模式"
+    },
+    {
+      "name": "login_sso_title",
+      "value": "上海大学统一身份认证"
+    },
+    {
+      "name": "login_logged_in_fmt",
+      "value": "已登录 · %s (%s)"
+    },
+    {
+      "name": "login_sso_desc",
+      "value": "直连 newsso.shu.edu.cn，同步身份与校园卡"
+    },
+    {
+      "name": "login_system_label",
+      "value": "培养体系"
+    },
+    {
+      "name": "login_id_placeholder",
+      "value": "请输入学号 / 工号"
+    },
+    {
+      "name": "login_pwd_placeholder",
+      "value": "请输入统一身份认证密码"
+    },
+    {
+      "name": "login_submitting",
+      "value": "正在认证..."
+    },
+    {
+      "name": "login_submit_btn",
+      "value": "登录校园账号"
+    },
+    {
+      "name": "login_two_step_header",
+      "value": "二次身份验证"
+    },
+    {
+      "name": "login_code_placeholder",
+      "value": "输入 6 位验证码"
+    },
+    {
+      "name": "login_send_code",
+      "value": "发送验证码"
+    },
+    {
+      "name": "login_verifying",
+      "value": "验证中..."
+    },
+    {
+      "name": "login_confirm_code_btn",
+      "value": "确认验证码并登录"
+    },
+    {
+      "name": "login_logout_btn",
+      "value": "退出当前账号（切回演示模式）"
+    },
+    {
+      "name": "login_privacy_note",
+      "value": "隐私说明：密码仅在本机通过 RSA-1024 加密后直接提交至 newsso.shu.edu.cn，不经过任何第三方服务器；凭证仅保存在本机沙箱。"
+    },
+    {
+      "name": "progress_major_rank",
+      "value": "专业排名"
+    },
+    {
+      "name": "progress_college_rank",
+      "value": "学院排名"
+    },
+    {
+      "name": "progress_study_progress",
+      "value": "修读进度"
+    },
+    {
+      "name": "progress_ongoing_fmt",
+      "value": "在修 %d 门"
+    },
+    {
+      "name": "progress_plan_title",
+      "value": "培养方案"
+    },
+    {
+      "name": "progress_module_title_fmt",
+      "value": "%s (%s/%s 学分)"
+    },
+    {
+      "name": "progress_course_detail_fmt",
+      "value": "%s · %s 学分 · %s"
+    },
+    {
+      "name": "progress_sync_menu",
+      "value": "同步学业"
+    },
+    {
+      "name": "progress_sync_notify_title",
+      "value": "学业同步"
+    },
+    {
+      "name": "rate_search_placeholder",
+      "value": "搜索课程名、课号或教师"
+    },
+    {
+      "name": "rate_this_term_schedule",
+      "value": "本学期课表"
+    },
+    {
+      "name": "rate_reviewed_badge",
+      "value": "已评"
+    },
+    {
+      "name": "rate_pending_badge",
+      "value": "待评"
+    },
+    {
+      "name": "rate_refresh_menu",
+      "value": "刷新课评"
+    },
+    {
+      "name": "rate_sync_title",
+      "value": "课评同步"
+    },
+    {
+      "name": "rate_fetched_fmt",
+      "value": "已拉取 %d 门实时课评"
+    },
+    {
+      "name": "rate_showing_cache",
+      "value": "当前展示缓存数据"
+    },
+    {
+      "name": "share_slot_1_2",
+      "value": "1-2 节 (08:00)"
+    },
+    {
+      "name": "share_slot_3_4",
+      "value": "3-4 节 (10:00)"
+    },
+    {
+      "name": "share_slot_5_6",
+      "value": "5-6 节 (13:00)"
+    },
+    {
+      "name": "share_slot_7_8",
+      "value": "7-8 节 (15:00)"
+    },
+    {
+      "name": "share_slot_9_10",
+      "value": "9-10 节 (18:00)"
+    },
+    {
+      "name": "share_slot_11_12",
+      "value": "11-12 节 (20:00)"
+    },
+    {
+      "name": "share_cloud_copied_title",
+      "value": "云端分享码已复制"
+    },
+    {
+      "name": "share_cloud_copied_fmt",
+      "value": "短码 %s · 可直接发给同学"
+    },
+    {
+      "name": "share_cloud_revoked_title",
+      "value": "云端分享码已销毁"
+    },
+    {
+      "name": "share_cloud_revoked_msg",
+      "value": "旧分享码已失效"
+    },
+    {
+      "name": "op_failed_title",
+      "value": "操作失败"
+    },
+    {
+      "name": "op_retry_later",
+      "value": "请稍后重试"
+    },
+    {
+      "name": "share_offline_copied_title",
+      "value": "已复制课表分享码"
+    },
+    {
+      "name": "share_offline_copied_fmt",
+      "value": "第 %d 周 · 可发给同学对比空档"
+    },
+    {
+      "name": "share_generated_title",
+      "value": "分享码已生成"
+    },
+    {
+      "name": "share_generated_fmt",
+      "value": "共 %d 节课"
+    },
+    {
+      "name": "share_demo_owner",
+      "value": "示例同学"
+    },
+    {
+      "name": "share_paste_code_title",
+      "value": "请先粘贴分享码"
+    },
+    {
+      "name": "share_paste_code_msg",
+      "value": "支持云端短码或 SHUYO: 离线码"
+    },
+    {
+      "name": "share_cloud_code_title",
+      "value": "云端分享码"
+    },
+    {
+      "name": "share_cloud_peer_fmt",
+      "value": "云端课表(%s)"
+    },
+    {
+      "name": "share_cloud_peer_default",
+      "value": "云端同学"
+    },
+    {
+      "name": "share_invalid_format_title",
+      "value": "分享码格式无效"
+    },
+    {
+      "name": "share_invalid_format_msg",
+      "value": "请粘贴完整的分享码"
+    },
+    {
+      "name": "share_peer_default",
+      "value": "同学"
+    },
+    {
+      "name": "share_parse_fail_title",
+      "value": "分享码解析失败"
+    },
+    {
+      "name": "share_parse_fail_msg",
+      "value": "请确认分享码完整无截断"
+    },
+    {
+      "name": "share_free_slot_item_fmt",
+      "value": "%s %d-%d 节"
+    },
+    {
+      "name": "share_compare_done_title",
+      "value": "空档对比完成"
+    },
+    {
+      "name": "share_compare_done_fmt",
+      "value": "与 %s 共有 %d 个共同空闲时段"
+    },
+    {
+      "name": "share_enter_course_title",
+      "value": "请输入课程名称"
+    },
+    {
+      "name": "share_enter_course_msg",
+      "value": "例如：组会 / 实验课 / 社团活动"
+    },
+    {
+      "name": "share_added_title",
+      "value": "已添加至课表"
+    },
+    {
+      "name": "share_added_fmt",
+      "value": "%s · 已同步至桌面卡片"
+    },
+    {
+      "name": "share_my_schedule_title",
+      "value": "分享我的课表"
+    },
+    {
+      "name": "share_current_summary_fmt",
+      "value": "当前：%s · 第 %d 周（%d 节）"
+    },
+    {
+      "name": "share_cloud_code_fmt",
+      "value": "云端分享短码：%s"
+    },
+    {
+      "name": "share_generating",
+      "value": "生成中..."
+    },
+    {
+      "name": "share_gen_cloud_btn",
+      "value": "生成云端分享短码"
+    },
+    {
+      "name": "share_copy_offline_btn",
+      "value": "复制离线课表码"
+    },
+    {
+      "name": "share_revoke_btn",
+      "value": "销毁"
+    },
+    {
+      "name": "share_compare_title",
+      "value": "导入对比共同空档"
+    },
+    {
+      "name": "share_input_placeholder",
+      "value": "粘贴同学发来的 SHUYO: 课表分享码"
+    },
+    {
+      "name": "share_compare_btn",
+      "value": "对比本周共同空闲时段"
+    },
+    {
+      "name": "share_common_slots_fmt",
+      "value": "与 %s 的共同空档（工作日 1-10 节）"
+    },
+    {
+      "name": "share_custom_add_title",
+      "value": "手动添加自定义课程"
+    },
+    {
+      "name": "share_custom_name_ph",
+      "value": "课程或日程名称（必填）"
+    },
+    {
+      "name": "share_custom_room_ph",
+      "value": "教室/地点"
+    },
+    {
+      "name": "share_custom_teacher_ph",
+      "value": "教师/备注"
+    },
+    {
+      "name": "share_add_btn",
+      "value": "添加到本周课表"
+    },
+    {
+      "name": "share_page_title",
+      "value": "课表分享"
+    },
+    {
+      "name": "schedule_export_fail",
+      "value": "导出失败"
+    },
+    {
+      "name": "schedule_no_ctx",
+      "value": "无法获取上下文"
+    },
+    {
+      "name": "schedule_export_title",
+      "value": "课表导出"
+    },
+    {
+      "name": "schedule_term_switched",
+      "value": "已切换学期"
+    },
+    {
+      "name": "schedule_term_week_fmt",
+      "value": "%s · 第 %d 周"
+    },
+    {
+      "name": "schedule_set_this_week",
+      "value": "设为本周"
+    },
+    {
+      "name": "schedule_calibrated_title",
+      "value": "已校准当前周"
+    },
+    {
+      "name": "schedule_calibrated_fmt",
+      "value": "本周已设为第 %d 周并同步桌面卡片"
+    },
+    {
+      "name": "schedule_sync_menu",
+      "value": "同步课表"
+    },
+    {
+      "name": "schedule_academic_title",
+      "value": "教务课表"
+    },
+    {
+      "name": "schedule_grid_view",
+      "value": "网格视图"
+    },
+    {
+      "name": "schedule_list_view",
+      "value": "列表视图"
+    },
+    {
+      "name": "schedule_export_ics",
+      "value": "导出日历"
+    },
+    {
+      "name": "settings_identity_title",
+      "value": "校园身份与校区"
+    },
+    {
+      "name": "settings_not_logged_in",
+      "value": "未登录校园账号"
+    },
+    {
+      "name": "settings_id_campus_fmt",
+      "value": "学号 %s · %s"
+    },
+    {
+      "name": "settings_login_hint",
+      "value": "登录后同步真实校园身份与校园卡"
+    },
+    {
+      "name": "settings_manage_account",
+      "value": "账号管理"
+    },
+    {
+      "name": "settings_go_login",
+      "value": "去登录"
+    },
+    {
+      "name": "settings_system_prefix",
+      "value": "体系"
+    },
+    {
+      "name": "settings_system_switched",
+      "value": "已切换培养体系"
+    },
+    {
+      "name": "settings_undergrad_view",
+      "value": "本科生视图"
+    },
+    {
+      "name": "settings_graduate_view",
+      "value": "研究生视图"
+    },
+    {
+      "name": "settings_campus_switched",
+      "value": "已切换常驻校区"
+    },
+    {
+      "name": "settings_theme_title",
+      "value": "外观主题"
+    },
+    {
+      "name": "settings_custom_color_title",
+      "value": "自定义主题色"
+    },
+    {
+      "name": "settings_prefs_net_title",
+      "value": "偏好与网络"
+    },
+    {
+      "name": "settings_campus_sky_toggle",
+      "value": "开启校园天色背景"
+    },
+    {
+      "name": "settings_webvpn_fallback_toggle",
+      "value": "校外自动回退 WebVPN"
+    },
+    {
+      "name": "settings_webvpn_gateway",
+      "value": "WebVPN 网关连接"
+    },
+    {
+      "name": "settings_connected",
+      "value": "已连接"
+    },
+    {
+      "name": "settings_connect_now",
+      "value": "一键连接"
+    },
+    {
+      "name": "settings_shuyo_verify",
+      "value": "ShuYo 学生身份认证"
+    },
+    {
+      "name": "settings_verified_logout",
+      "value": "已认证 · 点此注销"
+    },
+    {
+      "name": "settings_verify_now",
+      "value": "立即绑定"
+    },
+    {
+      "name": "settings_student_id_title",
+      "value": "学生身份"
+    },
+    {
+      "name": "settings_cloud_verified",
+      "value": "已完成云端认证"
+    },
+    {
+      "name": "settings_login_first",
+      "value": "请先登录校园账号"
+    },
+    {
+      "name": "settings_widget_settings",
+      "value": "卡片设置"
+    },
+    {
+      "name": "settings_widget_bg_set",
+      "value": "已设背景"
+    },
+    {
+      "name": "settings_widget_style_refresh",
+      "value": "样式与刷新"
+    },
+    {
+      "name": "settings_widget_subtitle",
+      "value": "网格布局 · 背景图片 · 刷新策略"
+    },
+    {
+      "name": "settings_window_state",
+      "value": "多设备窗口状态"
+    },
+    {
+      "name": "content_tip1_tag",
+      "value": "桌面卡片"
+    },
+    {
+      "name": "content_tip1_title",
+      "value": "添加「周日程」与「今日日程」桌面服务卡片"
+    },
+    {
+      "name": "content_tip1_body",
+      "value": "桌面长按 SHU友 图标选择“服务卡片”，支持周日程 6×4 全景网格与今日日程 2×2 / 2×4 列表卡片，点击直达对应日程视图。"
+    },
+    {
+      "name": "content_tip2_tag",
+      "value": "使用提示"
+    },
+    {
+      "name": "content_tip2_title",
+      "value": "如何查找实时空教室"
+    },
+    {
+      "name": "content_tip2_body",
+      "value": "在首页点击“空教室”，按校区、教学楼与节次即可筛选当日空闲教室（开放时间 07:00–23:00 直连学校实时接口）。"
+    },
+    {
+      "name": "content_tip3_tag",
+      "value": "日程同步"
+    },
+    {
+      "name": "content_tip3_title",
+      "value": "导出标准 .ics 日历文件与分享课表"
+    },
+    {
+      "name": "content_tip3_body",
+      "value": "日程页右上角支持一键分享标准 .ics 文件导入系统日历；“课表分享与对比”支持生成 SHUYO 分享码与同学一键对比共同空档。"
+    },
+    {
+      "name": "content_tip4_tag",
+      "value": "账号安全"
+    },
+    {
+      "name": "content_tip4_title",
+      "value": "统一身份认证与企微扫码登录说明"
+    },
+    {
+      "name": "content_tip4_body",
+      "value": "支持上海大学统一身份认证（本机 RSA 加密 + 二次验证）与企业微信扫码登录，登录后自动同步真实身份、校园卡余额与近 30 天账单。"
+    },
+    {
+      "name": "content_sys_notice_tag",
+      "value": "系统公告"
+    },
+    {
+      "name": "content_feedback_title",
+      "value": "意见反馈"
+    },
+    {
+      "name": "content_feedback_min_len",
+      "value": "请输入至少 4 个字的反馈内容"
+    },
+    {
+      "name": "content_all_read_msg",
+      "value": "系统通知与使用提示已标记已读"
+    },
+    {
+      "name": "content_section_title",
+      "value": "系统公告与使用提示"
+    },
+    {
+      "name": "content_feedback_section",
+      "value": "意见反馈（直达 ShuYo 后台）"
+    },
+    {
+      "name": "content_feedback_ph",
+      "value": "输入问题、建议或课程纠错..."
+    },
+    {
+      "name": "content_submitting",
+      "value": "提交中..."
+    },
+    {
+      "name": "content_submit_btn",
+      "value": "提交反馈"
+    },
+    {
+      "name": "content_page_title",
+      "value": "通知与提示"
+    },
+    {
+      "name": "sheet_sys_undergrad",
+      "value": "本科生系统（全功能）"
+    },
+    {
+      "name": "sheet_sys_grad",
+      "value": "研究生系统（首页/日程）"
+    },
+    {
+      "name": "sheet_preset_exquisite",
+      "value": "最高沉浸（精美）"
+    },
+    {
+      "name": "sheet_preset_gentle",
+      "value": "轻柔沉浸"
+    },
+    {
+      "name": "sheet_preset_adaptive",
+      "value": "系统自适应"
+    },
+    {
+      "name": "sheet_preset_off",
+      "value": "关闭"
+    },
+    {
+      "name": "sheet_demo_account_fmt",
+      "value": "%s（演示账户）"
+    },
+    {
+      "name": "sheet_id_cap_fmt",
+      "value": "学号 %s · %s"
+    },
+    {
+      "name": "sheet_hds_level_label",
+      "value": "HDS 材质档位"
+    },
+    {
+      "name": "sheet_immersive_title",
+      "value": "沉浸光感效果"
+    },
+    {
+      "name": "sheet_immersive_desc",
+      "value": "控制 Select、bindSheet 及系统级沉浸材质"
+    },
+    {
+      "name": "sheet_point_light_title",
+      "value": "HDS 点光源交互光效"
+    },
+    {
+      "name": "sheet_point_light_desc",
+      "value": "在固定非滚动交互台与动态口令环启用点光源照射"
+    },
+    {
+      "name": "sheet_webvpn_desc",
+      "value": "教务、空教室、动态口令与图书馆直连不可达时自动切换"
+    },
+    {
+      "name": "sheet_sky_title",
+      "value": "宝山昼夜星图背景"
+    },
+    {
+      "name": "sheet_sky_desc",
+      "value": "按宝山校区时间与深浅色呈现天色渐变与星点"
+    },
+    {
+      "name": "ann_loading_body",
+      "value": "正在加载官网正文..."
+    },
+    {
+      "name": "ann_follow_all",
+      "value": "一键全部关注"
+    },
+    {
+      "name": "ann_unfollow_all",
+      "value": "一键全部取消关注"
+    },
+    {
+      "name": "card_type_all",
+      "value": "全部"
+    },
+    {
+      "name": "card_type_spend",
+      "value": "消费"
+    },
+    {
+      "name": "card_type_topup",
+      "value": "充值"
+    },
+    {
+      "name": "card_range_7d",
+      "value": "近 7 天"
+    },
+    {
+      "name": "card_range_30d",
+      "value": "近 30 天"
+    },
+    {
+      "name": "card_range_all",
+      "value": "全部时间"
+    },
+    {
+      "name": "card_title_fmt",
+      "value": "一卡通 · %s"
+    },
+    {
+      "name": "card_status_fmt",
+      "value": "状态：%s"
+    },
+    {
+      "name": "card_interval_spend_fmt",
+      "value": "区间累计消费 ¥%s"
+    },
+    {
+      "name": "card_wecom_topup",
+      "value": "企微充值"
+    },
+    {
+      "name": "card_sync_balance",
+      "value": "同步最新余额"
+    },
+    {
+      "name": "card_weekly_trend",
+      "value": "一周消费趋势"
+    },
+    {
+      "name": "card_weekly_total_fmt",
+      "value": "近 7 天 ¥%s"
+    },
+    {
+      "name": "card_bar_toast_fmt",
+      "value": "%s 消费 ¥%s"
+    },
+    {
+      "name": "classroom_12_periods",
+      "value": "今日 12 节次占用状态"
+    },
+    {
+      "name": "course_detail_meta_fmt",
+      "value": "%s · %s 学分 · %s"
+    },
+    {
+      "name": "course_detail_teacher",
+      "value": "授课教师"
+    },
+    {
+      "name": "course_detail_room",
+      "value": "上课地点"
+    },
+    {
+      "name": "course_detail_time",
+      "value": "上课时间"
+    },
+    {
+      "name": "course_detail_weeks",
+      "value": "教学周次"
+    },
+    {
+      "name": "course_detail_hours",
+      "value": "学时分布"
+    },
+    {
+      "name": "course_detail_reminder",
+      "value": "课前 15 分钟提醒"
+    },
+    {
+      "name": "course_detail_reminder_desc",
+      "value": "开启后将在开课前自动推送上课地点提示"
+    },
+    {
+      "name": "course_detail_view_rate",
+      "value": "查看该课程课评"
+    },
+    {
+      "name": "lib_confirm_seat_fmt",
+      "value": "确认预约 %s 号座位"
+    },
+    {
+      "name": "lib_slot_fmt",
+      "value": "预约时段：%s"
+    },
+    {
+      "name": "lib_book_now_fmt",
+      "value": "立即预约 %s 号位"
+    },
+    {
+      "name": "lib_recent_bookings",
+      "value": "我的近期预约记录"
+    },
+    {
+      "name": "lib_booking_item_fmt",
+      "value": "%s · %s (%s号)"
+    },
+    {
+      "name": "lib_checkin_btn",
+      "value": "签到"
+    },
+    {
+      "name": "lib_checkin_title",
+      "value": "图书馆签到"
+    },
+    {
+      "name": "lib_checkout_btn",
+      "value": "退座"
+    },
+    {
+      "name": "lib_checkout_title",
+      "value": "图书馆退座"
+    },
+    {
+      "name": "lib_cancel_btn",
+      "value": "取消"
+    },
+    {
+      "name": "otp_sheet_title_fmt",
+      "value": "统一身份认证动态口令 · %s"
+    },
+    {
+      "name": "otp_update_sec_fmt",
+      "value": "%ds 后更新"
+    },
+    {
+      "name": "otp_refresh_now",
+      "value": "立即刷新"
+    },
+    {
+      "name": "otp_copy_btn",
+      "value": "复制动态口令"
+    },
+    {
+      "name": "rate_tag_clear",
+      "value": "讲解清晰"
+    },
+    {
+      "name": "rate_tag_interactive",
+      "value": "互动充分"
+    },
+    {
+      "name": "rate_tag_practical",
+      "value": "注重实践"
+    },
+    {
+      "name": "rate_tag_neat",
+      "value": "板书工整"
+    },
+    {
+      "name": "rate_tag_fast",
+      "value": "节奏较快"
+    },
+    {
+      "name": "rate_score_1",
+      "value": "不太推荐"
+    },
+    {
+      "name": "rate_score_2",
+      "value": "有待改进"
+    },
+    {
+      "name": "rate_score_3",
+      "value": "中规中矩"
+    },
+    {
+      "name": "rate_score_4",
+      "value": "值得推荐"
+    },
+    {
+      "name": "rate_score_5",
+      "value": "强烈推荐"
+    },
+    {
+      "name": "rate_review_cnt_fmt",
+      "value": "%d 人评价"
+    },
+    {
+      "name": "rate_unit_meta_fmt",
+      "value": "%s · %s · %s 学分"
+    },
+    {
+      "name": "rate_grading_fmt",
+      "value": "给分倾向：%s"
+    },
+    {
+      "name": "rate_live_stats",
+      "value": "实时课堂评价统计"
+    },
+    {
+      "name": "rate_my_overall",
+      "value": "我的总体推荐度"
+    },
+    {
+      "name": "rate_score_label_fmt",
+      "value": "%d 分 · %s"
+    },
+    {
+      "name": "rate_grading_label",
+      "value": "给分倾向"
+    },
+    {
+      "name": "rate_exp_tags_label",
+      "value": "课堂体验标签（最多选 3 项）"
+    },
+    {
+      "name": "rate_update_btn",
+      "value": "更新我的课评"
+    },
+    {
+      "name": "rate_submit_btn",
+      "value": "提交匿名课评"
+    },
+    {
+      "name": "rate_delete_btn",
+      "value": "删除我的课评"
+    },
+    {
+      "name": "host_reminder_on",
+      "value": "已开启上课提醒"
+    },
+    {
+      "name": "host_reminder_off",
+      "value": "已关闭上课提醒"
+    },
+    {
+      "name": "host_card_synced",
+      "value": "校园卡已同步"
+    },
+    {
+      "name": "host_card_bal_fmt",
+      "value": "余额 ¥%s（近180天分片账单）"
+    },
+    {
+      "name": "host_card_sync_fail",
+      "value": "校园卡同步失败"
+    },
+    {
+      "name": "host_card_login_hint",
+      "value": "请先登录校园账号以同步真实余额与流水"
+    },
+    {
+      "name": "host_demo_otp_refreshed",
+      "value": "演示口令已刷新"
+    },
+    {
+      "name": "host_demo_otp_fmt",
+      "value": "当前动态码 %s"
+    },
+    {
+      "name": "host_otp_copied",
+      "value": "已复制动态口令"
+    },
+    {
+      "name": "host_otp_copied_fmt",
+      "value": "%s（剩余 %d 秒）"
+    },
+    {
+      "name": "host_rate_saved_local",
+      "value": "课评已本地保存"
+    },
+    {
+      "name": "host_rate_saved_hint",
+      "value": "登录完成学生认证后自动同步云端"
+    },
+    {
+      "name": "host_rate_deleted",
+      "value": "删除课评"
+    },
+    {
+      "name": "host_ann_sources",
+      "value": "关注来源"
+    },
+    {
+      "name": "host_ann_followed_all",
+      "value": "已一键关注全部来源"
+    },
+    {
+      "name": "host_ann_unfollowed_all",
+      "value": "已一键取消全部关注"
+    },
+    {
+      "name": "host_seat_booked_ok",
+      "value": "座位预约成功"
+    },
+    {
+      "name": "host_seat_booked_fmt",
+      "value": "%s %s 号位"
+    },
+    {
+      "name": "host_booking_cancelled",
+      "value": "已取消预约"
+    },
+    {
+      "name": "host_seat_released",
+      "value": "座位已释放回可选状态"
+    },
+    {
+      "name": "qr_fetching",
+      "value": "正在获取企业微信登录二维码..."
+    },
+    {
+      "name": "qr_load_failed",
+      "value": "二维码加载失败，点击重试"
+    },
+    {
+      "name": "qr_scan_hint",
+      "value": "企业微信扫码，或存图后扫一扫选相册"
+    },
+    {
+      "name": "qr_scanned",
+      "value": "已扫码，请在企业微信中点击确认登录"
+    },
+    {
+      "name": "qr_confirmed",
+      "value": "已确认，正在同步校园身份与课表..."
+    },
+    {
+      "name": "qr_expired",
+      "value": "二维码已失效，点击刷新重新获取"
+    },
+    {
+      "name": "qr_timeout",
+      "value": "二维码已超时，点击刷新"
+    },
+    {
+      "name": "qr_syncing",
+      "value": "同步身份中..."
+    },
+    {
+      "name": "qr_confirm_in_wecom",
+      "value": "请在企微确认"
+    },
+    {
+      "name": "qr_tap_refresh",
+      "value": "点击刷新二维码"
+    },
+    {
+      "name": "qr_refresh_btn",
+      "value": "刷新二维码"
+    },
+    {
+      "name": "login_sheet_id_mode",
+      "value": "学号密码登录"
+    },
+    {
+      "name": "login_sheet_qr_mode",
+      "value": "企微扫码登录"
+    },
+    {
+      "name": "login_sheet_bal_fmt",
+      "value": "校园卡余额 ¥%s · 可随时切换账号"
+    },
+    {
+      "name": "login_sheet_subtitle",
+      "value": "支持学号密码或企业微信扫码登录"
+    },
+    {
+      "name": "login_sheet_method",
+      "value": "验证方式"
+    },
+    {
+      "name": "login_sheet_send",
+      "value": "发送"
+    },
+    {
+      "name": "login_sheet_syncing_all",
+      "value": "%s · 正在同步课表、学业与校园服务"
+    },
+    {
+      "name": "login_sheet_demo_back",
+      "value": "已切换回演示模式"
+    },
+    {
+      "name": "login_sheet_privacy",
+      "value": "仅直连上海大学官方认证（newsso.shu.edu.cn / 企业微信），密码本机 RSA 加密，凭证仅存本机沙箱。"
+    },
+    {
+      "name": "widget_refresh_auto",
+      "value": "24小时自动刷新"
+    },
+    {
+      "name": "widget_refresh_manual",
+      "value": "仅手动刷新"
+    },
+    {
+      "name": "widget_bg_updated",
+      "value": "卡片背景已更新"
+    },
+    {
+      "name": "widget_synced_all",
+      "value": "已同步至全部桌面卡片"
+    },
+    {
+      "name": "widget_bg_cleared",
+      "value": "已清除背景图"
+    },
+    {
+      "name": "widget_bg_restored",
+      "value": "已恢复默认自适应底色"
+    },
+    {
+      "name": "widget_reset_done",
+      "value": "已恢复默认样式"
+    },
+    {
+      "name": "widget_all_refreshed",
+      "value": "全部桌面卡片已刷新"
+    },
+    {
+      "name": "widget_show_weekend",
+      "value": "显示周六周日"
+    },
+    {
+      "name": "widget_show_non_current",
+      "value": "显示非本周课程"
+    },
+    {
+      "name": "widget_center_text",
+      "value": "格子文字居中显示"
+    },
+    {
+      "name": "widget_transparent_empty",
+      "value": "透明空格子（无课格透明）"
+    },
+    {
+      "name": "widget_cell_height",
+      "value": "格子高度"
+    },
+    {
+      "name": "widget_cell_radius",
+      "value": "格子圆角半径"
+    },
+    {
+      "name": "widget_cell_border",
+      "value": "格子边框宽度"
+    },
+    {
+      "name": "widget_no_border",
+      "value": "无边框"
+    },
+    {
+      "name": "widget_cell_opacity",
+      "value": "格子透明度（有色课程格）"
+    },
+    {
+      "name": "widget_bg_image",
+      "value": "卡片背景图片"
+    },
+    {
+      "name": "widget_bg_custom",
+      "value": "已自定义"
+    },
+    {
+      "name": "widget_bg_default",
+      "value": "默认底色"
+    },
+    {
+      "name": "widget_processing",
+      "value": "处理中..."
+    },
+    {
+      "name": "widget_pick_bg",
+      "value": "选择背景图片"
+    },
+    {
+      "name": "widget_clear_bg",
+      "value": "清除背景"
+    },
+    {
+      "name": "widget_refresh_freq",
+      "value": "刷新频率"
+    },
+    {
+      "name": "widget_refresh_mode_title",
+      "value": "卡片刷新方式"
+    },
+    {
+      "name": "widget_refresh_now",
+      "value": "立即刷新卡片"
+    },
+    {
+      "name": "widget_manual_refreshed",
+      "value": "已手动刷新卡片"
+    },
+    {
+      "name": "widget_both_synced",
+      "value": "周日程与今日日程卡片已同步"
+    },
+    {
+      "name": "widget_reset_btn",
+      "value": "恢复默认"
+    },
+    {
+      "name": "svc_acad_login_required",
+      "value": "请先登录校园账号以同步真实课表"
+    },
+    {
+      "name": "svc_acad_synced_fmt",
+      "value": "已同步 %s 共 %d 节课程%s"
+    },
+    {
+      "name": "svc_acad_webvpn_suffix",
+      "value": "（WebVPN）"
+    },
+    {
+      "name": "svc_acad_connect_fail",
+      "value": "未能连接本科生教务系统，请检查网络或重新登录"
+    },
+    {
+      "name": "svc_room_tbd",
+      "value": "待定教室"
+    },
+    {
+      "name": "svc_teacher_default",
+      "value": "授课教师"
+    },
+    {
+      "name": "svc_prog_login_required",
+      "value": "请先登录校园账号以同步学业进度与排名"
+    },
+    {
+      "name": "svc_prog_cert_title",
+      "value": "资格证书信息"
+    },
+    {
+      "name": "svc_prog_synced_fmt",
+      "value": "学业已同步 · GPA %s"
+    },
+    {
+      "name": "svc_prog_connect_fail",
+      "value": "未能同步学业进度与成绩排名，请检查校园网或 WebVPN 状态"
+    },
+    {
+      "name": "svc_prog_course_default",
+      "value": "课程"
+    },
+    {
+      "name": "svc_prog_plan_default",
+      "value": "培养计划"
+    },
+    {
+      "name": "svc_prog_cert_item",
+      "value": "资格证书"
+    },
+    {
+      "name": "svc_prog_cert_obtained",
+      "value": "已获得"
+    },
+    {
+      "name": "svc_prog_cert_not_obtained",
+      "value": "未获得"
+    },
+    {
+      "name": "svc_prog_cert_nature",
+      "value": "认证项目"
+    },
+    {
+      "name": "svc_prog_latest_term",
+      "value": "最新学期"
+    },
+    {
+      "name": "svc_prog_current_major",
+      "value": "当前专业"
+    },
+    {
+      "name": "svc_ann_latest",
+      "value": "最新"
+    },
+    {
+      "name": "svc_cal_official_title",
+      "value": "本学年官方校历"
+    },
+    {
+      "name": "svc_cal_shu_title",
+      "value": "上海大学校历"
+    },
+    {
+      "name": "svc_cx_auth_fail_fmt",
+      "value": "超星图书馆认证失败，请重试（%s）"
+    },
+    {
+      "name": "svc_cx_areas_ok_fmt",
+      "value": "已连接超星 %s（%d 个区域）"
+    },
+    {
+      "name": "svc_cx_areas_empty_fmt",
+      "value": "未匹配到 %s 开放区域"
+    },
+    {
+      "name": "svc_cx_seats_empty",
+      "value": "未读取到该区域座位信息"
+    },
+    {
+      "name": "svc_cx_seats_count_fmt",
+      "value": "共 %d 座（空余 %d）"
+    },
+    {
+      "name": "svc_cx_no_salt",
+      "value": "未获取到超星预约签名盐值，当前时段可能不可预约"
+    },
+    {
+      "name": "svc_cx_book_ok",
+      "value": "超星座位预约成功"
+    },
+    {
+      "name": "svc_cx_book_fail",
+      "value": "超星预约提交未通过"
+    },
+    {
+      "name": "svc_cx_cancel_ok",
+      "value": "已取消超星座位预约"
+    },
+    {
+      "name": "svc_cx_cancel_fail",
+      "value": "取消失败"
+    },
+    {
+      "name": "svc_cx_sign_ok",
+      "value": "签到成功"
+    },
+    {
+      "name": "svc_cx_sign_fail",
+      "value": "签到未通过"
+    },
+    {
+      "name": "svc_cx_finish_ok",
+      "value": "退座成功"
+    },
+    {
+      "name": "svc_cx_finish_fail",
+      "value": "退座未通过"
+    },
+    {
+      "name": "svc_cls_synced_fmt",
+      "value": "已同步 %d 间实时教室%s"
+    },
+    {
+      "name": "svc_cls_floor_default",
+      "value": "1层"
+    },
+    {
+      "name": "svc_cls_night_hint",
+      "value": "23:00–07:00 仅校内或 WebVPN 可访问，已展示本地缓存"
+    },
+    {
+      "name": "svc_cls_offline_hint",
+      "value": "直连教室系统暂不可达，已展示本地缓存"
+    },
+    {
+      "name": "svc_rate_recent_hot",
+      "value": "近期热评"
+    },
+    {
+      "name": "svc_rate_live_search",
+      "value": "实时检索"
+    },
+    {
+      "name": "svc_rate_my_review",
+      "value": "我的评价"
+    },
+    {
+      "name": "svc_rate_teacher_cnt_fmt",
+      "value": "%d 位教师"
+    },
+    {
+      "name": "svc_rate_need_verify",
+      "value": "请先登录并完成 ShuYo 学生身份认证"
+    },
+    {
+      "name": "svc_rate_demo_unsupported",
+      "value": "示例课程暂不支持提交至云端"
+    },
+    {
+      "name": "svc_rate_submit_ok",
+      "value": "评价已同步至 ShuYo 课评云端"
+    },
+    {
+      "name": "svc_rate_submit_fail",
+      "value": "课评提交失败，请稍后重试"
+    },
+    {
+      "name": "svc_rate_need_verify_short",
+      "value": "请先完成 ShuYo 学生身份认证"
+    },
+    {
+      "name": "svc_rate_delete_ok",
+      "value": "已删除该课程评价"
+    },
+    {
+      "name": "svc_rate_delete_fail",
+      "value": "删除评价失败"
+    },
+    {
+      "name": "svc_rate_feedback_ok",
+      "value": "课评纠错/反馈已提交"
+    },
+    {
+      "name": "svc_rate_feedback_fail",
+      "value": "反馈提交失败"
+    },
+    {
+      "name": "svc_grad_auth_fail",
+      "value": "研究生系统认证失败，请确认账号属于研究生或重新登录"
+    },
+    {
+      "name": "svc_grad_no_terms",
+      "value": "研究生系统未返回可查学期"
+    },
+    {
+      "name": "svc_grad_course_hours",
+      "value": "研究生课程"
+    },
+    {
+      "name": "svc_grad_major",
+      "value": "研究生培养"
+    },
+    {
+      "name": "svc_grad_synced_fmt",
+      "value": "已同步研究生课表 %s（%d 节）"
+    },
+    {
+      "name": "svc_lib_login_required",
+      "value": "请先登录校园账号以连接图书馆实时预约系统"
+    },
+    {
+      "name": "svc_lib_onsite_checkin",
+      "value": "该场馆请在现场闸机或桌面扫码签到"
+    },
+    {
+      "name": "svc_there_seat_default",
+      "value": "座位"
+    },
+    {
+      "name": "svc_there_connected_fmt",
+      "value": "已连接 %s%s"
+    },
+    {
+      "name": "svc_there_offline_fmt",
+      "value": "暂无法连接 %s，已展示本地座位"
+    },
+    {
+      "name": "svc_there_seats_fail",
+      "value": "读取区域座位失败"
+    },
+    {
+      "name": "svc_there_seats_cnt_fmt",
+      "value": "共 %d 个实时座位"
+    },
+    {
+      "name": "svc_there_seat_expired",
+      "value": "所选座位信息已失效，请刷新重选"
+    },
+    {
+      "name": "svc_there_book_ok",
+      "value": "座位预约成功"
+    },
+    {
+      "name": "svc_there_book_fail",
+      "value": "预约提交未通过"
+    },
+    {
+      "name": "svc_there_cancel_ok",
+      "value": "预约已取消"
+    },
+    {
+      "name": "svc_there_cancel_fail",
+      "value": "取消预约失败，请刷新确认状态"
+    },
+    {
+      "name": "svc_there_finish_ok",
+      "value": "已成功退座"
+    },
+    {
+      "name": "svc_there_finish_fail",
+      "value": "退座失败，请确认当前预约状态"
+    },
+    {
+      "name": "svc_otp_login_required",
+      "value": "请先登录上海大学校园账号以读取实时动态口令"
+    },
+    {
+      "name": "svc_otp_read_fail",
+      "value": "未能读取实时动态口令，请检查网络或重新登录"
+    },
+    {
+      "name": "svc_otp_synced_fmt",
+      "value": "已从官网同步实时动态口令%s"
+    },
+    {
+      "name": "svc_ics_empty",
+      "value": "当前学期暂无课程可导出"
+    },
+    {
+      "name": "svc_ics_none_generated",
+      "value": "未生成可导出的课程日程"
+    },
+    {
+      "name": "svc_ics_title_fmt",
+      "value": "%s 课表.ics"
+    },
+    {
+      "name": "svc_ics_desc_fmt",
+      "value": "共 %d 条标准日历日程，可直接导入系统日历"
+    },
+    {
+      "name": "svc_ics_done_fmt",
+      "value": "已生成 %d 条日程（.ics）"
+    },
+    {
+      "name": "svc_ics_share_fail",
+      "value": "拉起系统分享失败，请重试"
+    },
+    {
+      "name": "svc_ics_calname_fmt",
+      "value": "%s 课表"
+    },
+    {
+      "name": "svc_ics_event_desc_fmt",
+      "value": "教师：%s\\n课号：%s\\n周次：%s\\n学分：%s"
+    },
+    {
+      "name": "svc_ics_alarm_fmt",
+      "value": "15分钟后上课：%s (%s)"
+    },
+    {
+      "name": "svc_auth_bad_input",
+      "value": "请输入正确的学号和密码"
+    },
+    {
+      "name": "svc_auth_sso_unreachable",
+      "value": "无法连接上海大学统一身份认证（newsso），请检查网络后重试"
+    },
+    {
+      "name": "svc_auth_parse_fail",
+      "value": "登录参数解析失败，请稍后重试"
+    },
+    {
+      "name": "svc_auth_two_step_needed",
+      "value": "需要进行二次身份验证"
+    },
+    {
+      "name": "svc_auth_timeout",
+      "value": "连接上海大学认证服务超时或网络异常"
+    },
+    {
+      "name": "svc_auth_session_expired",
+      "value": "登录会话已失效，请重新输入学号密码"
+    },
+    {
+      "name": "svc_auth_code_sent",
+      "value": "验证码已发送，请查收"
+    },
+    {
+      "name": "svc_auth_code_send_fail",
+      "value": "发送验证码失败，请稍后重试"
+    },
+    {
+      "name": "svc_auth_verify_err",
+      "value": "验证请求异常，请重试"
+    },
+    {
+      "name": "svc_auth_no_portal_code",
+      "value": "统一认证已完成，但未能获取门户授权码，请重试"
+    },
+    {
+      "name": "svc_auth_missing_code",
+      "value": "门户授权码缺失，请重试"
+    },
+    {
+      "name": "svc_auth_wecom_code",
+      "value": "企业微信验证码"
+    },
+    {
+      "name": "svc_auth_bad_pwd",
+      "value": "学号或密码错误"
+    },
+    {
+      "name": "svc_auth_no_user",
+      "value": "未找到该上海大学账户"
+    },
+    {
+      "name": "svc_auth_bad_code",
+      "value": "验证码错误或已过期"
+    },
+    {
+      "name": "svc_auth_too_many",
+      "value": "尝试次数过多，请稍后再试"
+    },
+    {
+      "name": "svc_auth_failed_code_fmt",
+      "value": "认证未通过（%s）"
+    },
+    {
+      "name": "svc_auth_unavailable",
+      "value": "认证服务暂不可用，请稍后重试"
+    },
+    {
+      "name": "svc_portal_token_fail",
+      "value": "门户令牌换取失败，请重试"
+    },
+    {
+      "name": "svc_portal_connect_fail",
+      "value": "连接门户服务失败，请重试"
+    },
+    {
+      "name": "svc_portal_welcome_fmt",
+      "value": "欢迎回来，%s"
+    },
+    {
+      "name": "svc_backend_not_verified",
+      "value": "尚未绑定 ShuYo 学生身份"
+    },
+    {
+      "name": "svc_backend_revoke_ok",
+      "value": "已注销所有设备的 ShuYo 认证会话"
+    },
+    {
+      "name": "svc_backend_revoke_fail",
+      "value": "注销全部设备失败，请稍后重试"
+    },
+    {
+      "name": "svc_backend_purge_ok",
+      "value": "已永久清除 ShuYo 云端学生数据"
+    },
+    {
+      "name": "svc_backend_purge_fail",
+      "value": "清除云端数据失败，请稍后重试"
+    },
+    {
+      "name": "svc_content_enter_code",
+      "value": "请输入分享码"
+    },
+    {
+      "name": "svc_content_code_invalid",
+      "value": "分享码无效或已过期"
+    },
+    {
+      "name": "svc_content_parsed_fmt",
+      "value": "已解析云端课表（%d 节）"
+    },
+    {
+      "name": "svc_content_fb_ok",
+      "value": "反馈已提交至 ShuYo 后台"
+    },
+    {
+      "name": "svc_content_fb_fail",
+      "value": "反馈提交失败，请稍后重试"
+    },
+    {
+      "name": "svc_content_fb_cat",
+      "value": "建议"
+    },
+    {
+      "name": "svc_wecom_auth_fail",
+      "value": "企业微信授权失败，请刷新二维码重试"
+    },
+    {
+      "name": "svc_wecom_no_code",
+      "value": "未获取到校园门户授权码，请重试"
+    },
+    {
+      "name": "svc_wecom_timeout",
+      "value": "企业微信登录换取凭证超时，请重试"
+    },
+    {
+      "name": "svc_vpn_valid",
+      "value": "WebVPN 会话有效"
+    },
+    {
+      "name": "svc_vpn_need_login",
+      "value": "缺少统一身份认证会话，请先登录校园账号"
+    },
+    {
+      "name": "svc_vpn_start_fail",
+      "value": "WebVPN 认证启动失败"
+    },
+    {
+      "name": "svc_vpn_no_url",
+      "value": "WebVPN 授权地址缺失"
+    },
+    {
+      "name": "svc_vpn_auth_fail",
+      "value": "WebVPN 统一认证授权失败"
+    },
+    {
+      "name": "svc_vpn_sso_expired",
+      "value": "校园 SSO 会话已过期，请重新登录"
+    },
+    {
+      "name": "svc_vpn_no_callback",
+      "value": "WebVPN 回调缺少授权码"
+    },
+    {
+      "name": "svc_vpn_issue_fail",
+      "value": "WebVPN 会话签发失败"
+    },
+    {
+      "name": "svc_vpn_verify_fail",
+      "value": "WebVPN 身份校验未通过"
+    },
+    {
+      "name": "svc_vpn_connected",
+      "value": "WebVPN 已连接"
+    },
+    {
+      "name": "svc_vpn_timeout",
+      "value": "WebVPN 握手超时或网络异常"
+    },
+    {
+      "name": "campus_baoshan_full",
+      "value": "宝山校区"
+    },
+    {
+      "name": "map_no_context",
+      "value": "无法获取应用上下文"
+    },
+    {
+      "name": "map_data_read_fail",
+      "value": "离线校园地图数据读取失败"
+    },
+    {
+      "name": "map_svg_load_fail",
+      "value": "校区矢量底图加载失败"
+    },
+    {
+      "name": "map_canvas_error",
+      "value": "地图画布渲染异常"
+    },
+    {
+      "name": "map_loc_tip_title",
+      "value": "定位提示"
+    },
+    {
+      "name": "map_loc_ok_title",
+      "value": "定位成功"
+    },
+    {
+      "name": "map_out_of_campus",
+      "value": "当前位置不在上海大学三校区地图范围内"
+    },
+    {
+      "name": "map_loc_approx_fmt",
+      "value": "已定位（精度约 %d 米，仅供参考）"
+    },
+    {
+      "name": "map_loc_exact",
+      "value": "已定位到当前位置"
+    },
+    {
+      "name": "map_nav_launch_fail",
+      "value": "导航拉起失败"
+    },
+    {
+      "name": "map_nav_open_fail_fmt",
+      "value": "无法打开%s，请检查应用或浏览器状态"
+    },
+    {
+      "name": "map_reload_btn",
+      "value": "重新加载"
+    },
+    {
+      "name": "map_loading_svg",
+      "value": "正在加载离线矢量校园地图…"
+    },
+    {
+      "name": "map_place_loc_label",
+      "value": "位置"
+    },
+    {
+      "name": "map_place_alias_label",
+      "value": "其他名称"
+    },
+    {
+      "name": "map_nav_choose_walk",
+      "value": "选择导航方式（步行）"
+    },
+    {
+      "name": "map_nav_installed",
+      "value": "已安装 · 直达"
+    },
+    {
+      "name": "map_nav_web",
+      "value": "网页导航"
+    },
+    {
+      "name": "map_nav_no_coord",
+      "value": "暂无导航坐标"
+    },
+    {
+      "name": "map_nav_one_tap_fmt",
+      "value": "一键导航（%s）"
+    },
+    {
+      "name": "map_nav_here",
+      "value": "导航到这里"
+    },
+    {
+      "name": "map_nav_collapse",
+      "value": "收起"
+    },
+    {
+      "name": "map_nav_more",
+      "value": "更多地图"
+    },
+    {
+      "name": "map_svc_enable_loc",
+      "value": "请先在系统控制中心开启定位服务"
+    },
+    {
+      "name": "map_svc_no_perm",
+      "value": "未获得定位权限，可在系统设置中开启"
+    },
+    {
+      "name": "map_svc_loc_ok",
+      "value": "定位成功"
+    },
+    {
+      "name": "map_svc_last_loc",
+      "value": "已使用最近定位位置"
+    },
+    {
+      "name": "map_svc_switch_off",
+      "value": "系统定位开关已关闭，请先开启"
+    },
+    {
+      "name": "map_svc_perm_denied",
+      "value": "定位权限未授予，请前往设置开启"
+    },
+    {
+      "name": "map_svc_timeout",
+      "value": "暂未获取到位置，请移步开阔处重试"
+    },
+    {
+      "name": "map_app_amap",
+      "value": "高德地图"
+    },
+    {
+      "name": "map_app_petal",
+      "value": "花瓣地图 / 系统导航"
+    },
+    {
+      "name": "map_app_baidu",
+      "value": "百度地图"
+    },
+    {
+      "name": "map_app_tencent",
+      "value": "腾讯地图"
+    },
+    {
+      "name": "reminder_title",
+      "value": "提醒"
+    },
+    {
+      "name": "reminder_sync_now",
+      "value": "同步"
+    },
+    {
+      "name": "reminder_sys_notify_on",
+      "value": "系统通知已开启"
+    },
+    {
+      "name": "reminder_sys_notify_off",
+      "value": "系统通知未开启"
+    },
+    {
+      "name": "reminder_sys_lv_on",
+      "value": "实况窗已授权"
+    },
+    {
+      "name": "reminder_sys_lv_off",
+      "value": "实况窗未开启"
+    },
+    {
+      "name": "reminder_sec_agent",
+      "value": "后台代理提醒"
+    },
+    {
+      "name": "reminder_sec_liveview",
+      "value": "实况窗"
+    },
+    {
+      "name": "reminder_sec_notice",
+      "value": "通知公告提醒"
+    },
+    {
+      "name": "reminder_agent_course_title",
+      "value": "课前代理提醒"
+    },
+    {
+      "name": "reminder_agent_course_desc",
+      "value": "由系统后台接管定时提醒，退后台或清理进程仍可准点提示"
+    },
+    {
+      "name": "reminder_lead_prefix",
+      "value": "提前"
+    },
+    {
+      "name": "reminder_lead_min_fmt",
+      "value": "课前 %d 分钟"
+    },
+    {
+      "name": "reminder_agent_lib_title",
+      "value": "图书馆预约签到提醒"
+    },
+    {
+      "name": "reminder_agent_lib_desc",
+      "value": "座位预约待签到前 15 分钟自动定时提醒，避免超时释放"
+    },
+    {
+      "name": "reminder_course_manage_title",
+      "value": "当前学期课程提醒管理"
+    },
+    {
+      "name": "reminder_course_manage_fmt",
+      "value": "已选 %d/%d 门 · 系统有效 %d 条"
+    },
+    {
+      "name": "reminder_lv_course_title",
+      "value": "课程表实况窗（SCHEDULE）"
+    },
+    {
+      "name": "reminder_lv_course_desc",
+      "value": "课前倒计时与上课中在状态栏胶囊、锁屏与通知中心展示进度"
+    },
+    {
+      "name": "reminder_lv_lib_title",
+      "value": "图书馆预约实况窗"
+    },
+    {
+      "name": "reminder_lv_lib_desc",
+      "value": "待签到倒计时与入座学习中状态常驻胶囊卡片展示"
+    },
+    {
+      "name": "reminder_lv_auto_title",
+      "value": "启动应用自动刷新实况窗"
+    },
+    {
+      "name": "reminder_lv_auto_desc",
+      "value": "打开应用或同步课表时自动更新当前课程与预约实况窗"
+    },
+    {
+      "name": "reminder_lv_start_btn",
+      "value": "开启实况窗"
+    },
+    {
+      "name": "reminder_lv_update_btn",
+      "value": "刷新实况窗"
+    },
+    {
+      "name": "reminder_lv_stop_btn",
+      "value": "结束实况窗"
+    },
+    {
+      "name": "reminder_notice_ann_title",
+      "value": "已关注公告更新提醒"
+    },
+    {
+      "name": "reminder_notice_ann_desc",
+      "value": "关注的学院与部门发布新公告时发送系统通知（默认关闭）"
+    },
+    {
+      "name": "reminder_notice_urgent_title",
+      "value": "校园紧急通知提醒"
+    },
+    {
+      "name": "reminder_notice_urgent_desc",
+      "value": "收到重要服务提示或紧急校内公告时第一时间本地弹窗提醒"
+    },
+    {
+      "name": "reminder_notice_sources_title",
+      "value": "管理关注的公告来源"
+    },
+    {
+      "name": "reminder_notice_sources_fmt",
+      "value": "已关注 %d/%d 个"
+    },
+    {
+      "name": "reminder_notice_all_title",
+      "value": "查看全部校园通知公告"
+    },
+    {
+      "name": "reminder_notice_sys_title",
+      "value": "系统通知与权限管理"
+    },
+    {
+      "name": "reminder_notice_test_btn",
+      "value": "发送测试通知"
+    },
+    {
+      "name": "reminder_action_close",
+      "value": "关闭"
+    },
+    {
+      "name": "reminder_action_snooze",
+      "value": "5分钟后"
+    }
+  ]
+}

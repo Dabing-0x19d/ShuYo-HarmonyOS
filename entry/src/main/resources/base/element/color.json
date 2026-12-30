@@ -1,0 +1,76 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFF1F3F5"
+    },
+    {
+      "name": "page_bg",
+      "value": "#FFF1F3F5"
+    },
+    {
+      "name": "card_bg",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "sheet_card_bg",
+      "value": "#B3FFFFFF"
+    },
+    {
+      "name": "card_shadow",
+      "value": "#14000000"
+    },
+    {
+      "name": "card_elevated_bg",
+      "value": "#FFF7F8FA"
+    },
+    {
+      "name": "surface_subtle",
+      "value": "#FFE8ECF1"
+    },
+    {
+      "name": "text_primary",
+      "value": "#E5000000"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#66000000"
+    },
+    {
+      "name": "icon_secondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "divider_color",
+      "value": "#14000000"
+    },
+    {
+      "name": "titlebar_font_primary",
+      "value": "#E5000000"
+    },
+    {
+      "name": "titlebar_font_secondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "titlebar_icon_primary",
+      "value": "#E5000000"
+    },
+    {
+      "name": "titlebar_comp_bg_tertiary",
+      "value": "#0C000000"
+    },
+    {
+      "name": "sky_top",
+      "value": "#FFCFE3FF"
+    },
+    {
+      "name": "sky_bottom",
+      "value": "#FFF1F3F5"
+    }
+  ]
+}

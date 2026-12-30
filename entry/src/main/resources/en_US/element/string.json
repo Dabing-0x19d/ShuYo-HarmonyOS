@@ -1,0 +1,908 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ShuYo Native HarmonyOS Campus Assistant"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Immersive campus all-in-one app designed for SHUers"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ShuYo"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "ShuYo Schedule Widget"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "Provides weekly grid and today list schedule widgets"
+    },
+    {
+      "name": "week_card_display_name",
+      "value": "Weekly · Grid"
+    },
+    {
+      "name": "week_card_desc",
+      "value": "Full weekly timetable grid with week switching and quick access"
+    },
+    {
+      "name": "day_card_display_name",
+      "value": "Today · List"
+    },
+    {
+      "name": "day_card_desc",
+      "value": "Today's schedule list with refresh and quick access"
+    },
+    {
+      "name": "perm_approx_location_reason",
+      "value": "Used to locate your position on the campus map and calculate routes to landmarks"
+    },
+    {
+      "name": "perm_location_reason",
+      "value": "Used for precise positioning on the campus map and navigation guidance"
+    },
+    {
+      "name": "app_short_name",
+      "value": "SHUyo"
+    },
+    {
+      "name": "shu_university",
+      "value": "Shanghai University"
+    },
+    {
+      "name": "default_student_name",
+      "value": "SHU Student"
+    },
+    {
+      "name": "default_graduate_name",
+      "value": "SHU Grad"
+    },
+    {
+      "name": "material_adaptive",
+      "value": "Adaptive"
+    },
+    {
+      "name": "material_exquisite",
+      "value": "High Perf (Exquisite)"
+    },
+    {
+      "name": "material_gentle",
+      "value": "Mid Perf (Gentle)"
+    },
+    {
+      "name": "material_smooth",
+      "value": "Low Perf (Smooth)"
+    },
+    {
+      "name": "material_hds_supported",
+      "value": "HDS Immersive"
+    },
+    {
+      "name": "material_hds_fallback",
+      "value": "HDS Smooth Fallback"
+    },
+    {
+      "name": "material_ark_fallback",
+      "value": "Standard Bg Fallback"
+    },
+    {
+      "name": "palette_shu_blue",
+      "value": "SHU Lake Blue"
+    },
+    {
+      "name": "palette_panhe_teal",
+      "value": "Panchi Teal"
+    },
+    {
+      "name": "palette_crimson_maple",
+      "value": "Crimson Maple"
+    },
+    {
+      "name": "palette_starry_indigo",
+      "value": "Starry Indigo"
+    },
+    {
+      "name": "theme_color_studio",
+      "value": "Theme Color"
+    },
+    {
+      "name": "weekday_short_mon",
+      "value": "Mon"
+    },
+    {
+      "name": "weekday_short_tue",
+      "value": "Tue"
+    },
+    {
+      "name": "weekday_short_wed",
+      "value": "Wed"
+    },
+    {
+      "name": "weekday_short_thu",
+      "value": "Thu"
+    },
+    {
+      "name": "weekday_short_fri",
+      "value": "Fri"
+    },
+    {
+      "name": "weekday_short_sat",
+      "value": "Sat"
+    },
+    {
+      "name": "weekday_short_sun",
+      "value": "Sun"
+    },
+    {
+      "name": "weekday_prefix_fmt",
+      "value": "%s"
+    },
+    {
+      "name": "weekday_mon",
+      "value": "Mon"
+    },
+    {
+      "name": "weekday_tue",
+      "value": "Tue"
+    },
+    {
+      "name": "weekday_wed",
+      "value": "Wed"
+    },
+    {
+      "name": "weekday_thu",
+      "value": "Thu"
+    },
+    {
+      "name": "weekday_fri",
+      "value": "Fri"
+    },
+    {
+      "name": "weekday_sat",
+      "value": "Sat"
+    },
+    {
+      "name": "weekday_sun",
+      "value": "Sun"
+    },
+    {
+      "name": "weekday_full_mon",
+      "value": "Monday"
+    },
+    {
+      "name": "weekday_full_tue",
+      "value": "Tuesday"
+    },
+    {
+      "name": "weekday_full_wed",
+      "value": "Wednesday"
+    },
+    {
+      "name": "weekday_full_thu",
+      "value": "Thursday"
+    },
+    {
+      "name": "weekday_full_fri",
+      "value": "Friday"
+    },
+    {
+      "name": "weekday_full_sat",
+      "value": "Saturday"
+    },
+    {
+      "name": "weekday_full_sun",
+      "value": "Sunday"
+    },
+    {
+      "name": "today_short",
+      "value": "Today"
+    },
+    {
+      "name": "day_today",
+      "value": "Today"
+    },
+    {
+      "name": "day_tomorrow",
+      "value": "Tomorrow"
+    },
+    {
+      "name": "day_after_tomorrow",
+      "value": "Day After"
+    },
+    {
+      "name": "today_weekday_fmt",
+      "value": "Today (%s)"
+    },
+    {
+      "name": "month_day_weekday_fmt",
+      "value": "%d/%d (%s)"
+    },
+    {
+      "name": "week_num_fmt",
+      "value": "Week %d"
+    },
+    {
+      "name": "weeks_range_fmt",
+      "value": "Wks %s-%s"
+    },
+    {
+      "name": "weeks_1_16",
+      "value": "Wks 1-16"
+    },
+    {
+      "name": "section_header",
+      "value": "Sec"
+    },
+    {
+      "name": "section_single_fmt",
+      "value": "Sec %d"
+    },
+    {
+      "name": "section_range_fmt",
+      "value": "Sec %d-%d"
+    },
+    {
+      "name": "section_range_short_fmt",
+      "value": "S%d-%d"
+    },
+    {
+      "name": "section_time_fmt",
+      "value": "Sec %d-%d · %s"
+    },
+    {
+      "name": "section_span_fmt",
+      "value": "Sec %d-%d · %s - %s"
+    },
+    {
+      "name": "course_count_fmt",
+      "value": "%d cls"
+    },
+    {
+      "name": "credit_fmt",
+      "value": "%s cr"
+    },
+    {
+      "name": "seat_count_fmt",
+      "value": "%d seats"
+    },
+    {
+      "name": "seat_no_fmt",
+      "value": "#%s"
+    },
+    {
+      "name": "greeting_late_night",
+      "value": "Late night, get some rest"
+    },
+    {
+      "name": "greeting_morning",
+      "value": "Good morning, have a great day"
+    },
+    {
+      "name": "greeting_noon",
+      "value": "Good noon, remember to eat"
+    },
+    {
+      "name": "greeting_afternoon",
+      "value": "Good afternoon, keep going"
+    },
+    {
+      "name": "greeting_evening",
+      "value": "Good evening, enjoy the night"
+    },
+    {
+      "name": "banner_student_fmt",
+      "value": "%s · %s · %s"
+    },
+    {
+      "name": "banner_demo_fmt",
+      "value": "Demo Mode · %s"
+    },
+    {
+      "name": "system_undergrad",
+      "value": "Undergrad"
+    },
+    {
+      "name": "system_graduate",
+      "value": "Graduate"
+    },
+    {
+      "name": "webvpn_label",
+      "value": "WebVPN"
+    },
+    {
+      "name": "direct_connect_label",
+      "value": "Direct"
+    },
+    {
+      "name": "webvpn_auto_fallback",
+      "value": "WebVPN Auto Fallback"
+    },
+    {
+      "name": "campus_direct_connect",
+      "value": "Campus Direct"
+    },
+    {
+      "name": "tab_home",
+      "value": "Home"
+    },
+    {
+      "name": "tab_rate",
+      "value": "Reviews"
+    },
+    {
+      "name": "tab_reminder",
+      "value": "Alerts"
+    },
+    {
+      "name": "tab_progress",
+      "value": "Progress"
+    },
+    {
+      "name": "tab_schedule",
+      "value": "Schedule"
+    },
+    {
+      "name": "nav_home_board",
+      "value": "Home Board"
+    },
+    {
+      "name": "nav_rate_square",
+      "value": "Course Reviews"
+    },
+    {
+      "name": "nav_reminder_center",
+      "value": "Reminders"
+    },
+    {
+      "name": "nav_academic_progress",
+      "value": "Academic Progress"
+    },
+    {
+      "name": "nav_course_schedule",
+      "value": "Schedule"
+    },
+    {
+      "name": "nav_campus_services",
+      "value": "Campus Services"
+    },
+    {
+      "name": "nav_classroom_query",
+      "value": "Free Classrooms"
+    },
+    {
+      "name": "nav_library_booking",
+      "value": "Library Booking"
+    },
+    {
+      "name": "nav_announcements",
+      "value": "Announcements"
+    },
+    {
+      "name": "nav_campus_map",
+      "value": "Campus Map"
+    },
+    {
+      "name": "nav_academic_calendar",
+      "value": "Academic Calendar"
+    },
+    {
+      "name": "nav_schedule_share",
+      "value": "Schedule Share & Compare"
+    },
+    {
+      "name": "nav_tips_and_notices",
+      "value": "Notices & Tips"
+    },
+    {
+      "name": "nav_campus_card_bills",
+      "value": "Campus Card Bills"
+    },
+    {
+      "name": "nav_otp_token",
+      "value": "OTP Token"
+    },
+    {
+      "name": "nav_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "today_schedule_fmt",
+      "value": "Today · %s"
+    },
+    {
+      "name": "no_course_today",
+      "value": "No classes today"
+    },
+    {
+      "name": "no_course_this_week",
+      "value": "No classes this week"
+    },
+    {
+      "name": "widget_today_header",
+      "value": "Today"
+    },
+    {
+      "name": "widget_today_prefix",
+      "value": "Today · "
+    },
+    {
+      "name": "widget_today_short_prefix",
+      "value": "Today "
+    },
+    {
+      "name": "widget_today_header_fmt",
+      "value": "Today · %s"
+    },
+    {
+      "name": "widget_week_title",
+      "value": "Weekly"
+    },
+    {
+      "name": "widget_week_subtitle_fmt",
+      "value": "%s · %d cls"
+    },
+    {
+      "name": "widget_non_current_prefix",
+      "value": "[Other]%s"
+    },
+    {
+      "name": "default_term_label",
+      "value": "2026-2027 Fall"
+    },
+    {
+      "name": "campus_baoshan",
+      "value": "Baoshan"
+    },
+    {
+      "name": "campus_yanchang",
+      "value": "Yanchang"
+    },
+    {
+      "name": "campus_jiading",
+      "value": "Jiading"
+    },
+    {
+      "name": "building_all",
+      "value": "All Buildings"
+    },
+    {
+      "name": "building_aj",
+      "value": "AJ Bldg"
+    },
+    {
+      "name": "building_bj",
+      "value": "BJ Bldg"
+    },
+    {
+      "name": "building_cj",
+      "value": "CJ Bldg"
+    },
+    {
+      "name": "building_dj",
+      "value": "DJ Bldg"
+    },
+    {
+      "name": "building_ej",
+      "value": "EJ Bldg"
+    },
+    {
+      "name": "building_j",
+      "value": "J Bldg"
+    },
+    {
+      "name": "section_opt_now",
+      "value": "Free Now (Sec 1-2)"
+    },
+    {
+      "name": "section_opt_1_2",
+      "value": "Morning 1-2 (08:00-09:40)"
+    },
+    {
+      "name": "section_opt_3_4",
+      "value": "Morning 3-4 (10:00-11:40)"
+    },
+    {
+      "name": "section_opt_5_6",
+      "value": "Afternoon 5-6 (13:00-14:40)"
+    },
+    {
+      "name": "section_opt_7_8",
+      "value": "Afternoon 7-8 (15:00-16:40)"
+    },
+    {
+      "name": "section_opt_9_10",
+      "value": "Evening 9-10 (18:00-19:40)"
+    },
+    {
+      "name": "section_opt_11_12",
+      "value": "Evening 11-12 (20:00-21:40)"
+    },
+    {
+      "name": "room_type_all",
+      "value": "All Types"
+    },
+    {
+      "name": "room_type_normal",
+      "value": "Standard Room"
+    },
+    {
+      "name": "room_type_study",
+      "value": "Study Room"
+    },
+    {
+      "name": "room_type_smart",
+      "value": "Smart Room"
+    },
+    {
+      "name": "college_all",
+      "value": "All Colleges"
+    },
+    {
+      "name": "college_cs",
+      "value": "School of Computer"
+    },
+    {
+      "name": "college_sci",
+      "value": "College of Sciences"
+    },
+    {
+      "name": "college_basic",
+      "value": "General Education Dept"
+    },
+    {
+      "name": "college_marx",
+      "value": "School of Marxism"
+    },
+    {
+      "name": "rate_sort_score",
+      "value": "Top Rated"
+    },
+    {
+      "name": "rate_sort_count",
+      "value": "Most Reviewed"
+    },
+    {
+      "name": "rate_sort_grading",
+      "value": "Generous Grading"
+    },
+    {
+      "name": "lib_venue_main",
+      "value": "Main Library"
+    },
+    {
+      "name": "lib_venue_24h",
+      "value": "24H Study Space"
+    },
+    {
+      "name": "lib_venue_yanchang_smart",
+      "value": "Yanchang Smart Center"
+    },
+    {
+      "name": "lib_venue_sci_art",
+      "value": "Science & Art Center"
+    },
+    {
+      "name": "lib_venue_qwc",
+      "value": "Qian Weichang Library"
+    },
+    {
+      "name": "lib_venue_jiading",
+      "value": "Jiading Library"
+    },
+    {
+      "name": "lib_venue_wenhui",
+      "value": "Yanchang Wenhui Library"
+    },
+    {
+      "name": "lib_area_main_e2",
+      "value": "2F East Reading"
+    },
+    {
+      "name": "lib_area_main_w2",
+      "value": "2F West Reading"
+    },
+    {
+      "name": "lib_area_main_s3",
+      "value": "3F Quiet Zone"
+    },
+    {
+      "name": "lib_area_24h_a",
+      "value": "Study Space Zone A"
+    },
+    {
+      "name": "lib_area_24h_b",
+      "value": "Study Space Zone B"
+    },
+    {
+      "name": "lib_area_yc_smart",
+      "value": "Smart Center Study"
+    },
+    {
+      "name": "lib_area_sci_art",
+      "value": "Sci & Art Reading"
+    },
+    {
+      "name": "lib_area_qwc_outer",
+      "value": "4F Outer Corridor"
+    },
+    {
+      "name": "lib_area_qwc_inner",
+      "value": "4F Inner Seminar"
+    },
+    {
+      "name": "lib_area_jd_1",
+      "value": "1F Study Room"
+    },
+    {
+      "name": "lib_area_jd_2",
+      "value": "2F Humanities Reading"
+    },
+    {
+      "name": "lib_area_wh_b",
+      "value": "Wenhui Zone B"
+    },
+    {
+      "name": "lib_area_wh_c",
+      "value": "Wenhui Zone C"
+    },
+    {
+      "name": "lib_slot_today_1",
+      "value": "Today 08:30 - 11:30"
+    },
+    {
+      "name": "lib_slot_today_2",
+      "value": "Today 13:00 - 16:00"
+    },
+    {
+      "name": "lib_slot_today_3",
+      "value": "Today 16:30 - 19:30"
+    },
+    {
+      "name": "lib_slot_today_4",
+      "value": "Today 19:00 - 22:00"
+    },
+    {
+      "name": "lib_slot_tomorrow_1",
+      "value": "Tomorrow 08:30 - 11:30"
+    },
+    {
+      "name": "lib_status_booked",
+      "value": "Booked"
+    },
+    {
+      "name": "lib_status_pending_checkin",
+      "value": "Check-in"
+    },
+    {
+      "name": "lib_status_in_use",
+      "value": "In Use"
+    },
+    {
+      "name": "lib_status_cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "lib_status_checked_out",
+      "value": "Checked Out"
+    },
+    {
+      "name": "lib_status_ended",
+      "value": "Ended"
+    },
+    {
+      "name": "lib_status_maint",
+      "value": "Maint."
+    },
+    {
+      "name": "lib_status_avail",
+      "value": "Available"
+    },
+    {
+      "name": "lib_status_my_booked",
+      "value": "Mine"
+    },
+    {
+      "name": "status_normal",
+      "value": "Normal"
+    },
+    {
+      "name": "live_calendar_default_title",
+      "value": "2026-2027 Academic Calendar"
+    },
+    {
+      "name": "default_college_cs",
+      "value": "School of Computer Engineering & Science"
+    },
+    {
+      "name": "default_major_cs",
+      "value": "Computer Science & Technology"
+    },
+    {
+      "name": "custom_label",
+      "value": "Custom"
+    },
+    {
+      "name": "manual_add_label",
+      "value": "Manual"
+    },
+    {
+      "name": "grading_generous",
+      "value": "Generous"
+    },
+    {
+      "name": "grading_fair",
+      "value": "Fair"
+    },
+    {
+      "name": "grading_strict",
+      "value": "Strict"
+    },
+    {
+      "name": "progress_status_all",
+      "value": "All"
+    },
+    {
+      "name": "progress_status_passed",
+      "value": "Passed"
+    },
+    {
+      "name": "progress_status_ongoing",
+      "value": "Ongoing"
+    },
+    {
+      "name": "progress_status_unstarted",
+      "value": "Pending"
+    },
+    {
+      "name": "reminder_title",
+      "value": "Reminders"
+    },
+    {
+      "name": "reminder_sync_now",
+      "value": "Sync"
+    },
+    {
+      "name": "reminder_sys_notify_on",
+      "value": "Notifications On"
+    },
+    {
+      "name": "reminder_sys_notify_off",
+      "value": "Notifications Off"
+    },
+    {
+      "name": "reminder_sys_lv_on",
+      "value": "Live View On"
+    },
+    {
+      "name": "reminder_sys_lv_off",
+      "value": "Live View Off"
+    },
+    {
+      "name": "reminder_sec_agent",
+      "value": "Agent Reminders"
+    },
+    {
+      "name": "reminder_sec_liveview",
+      "value": "Live View"
+    },
+    {
+      "name": "reminder_sec_notice",
+      "value": "Announcement Alerts"
+    },
+    {
+      "name": "reminder_agent_course_title",
+      "value": "Class Agent Reminders"
+    },
+    {
+      "name": "reminder_agent_course_desc",
+      "value": "System-managed scheduled alerts even when app is closed"
+    },
+    {
+      "name": "reminder_lead_prefix",
+      "value": "Lead"
+    },
+    {
+      "name": "reminder_lead_min_fmt",
+      "value": "%d min before"
+    },
+    {
+      "name": "reminder_agent_lib_title",
+      "value": "Library Check-in Reminder"
+    },
+    {
+      "name": "reminder_agent_lib_desc",
+      "value": "Remind 15 min before seat check-in deadline"
+    },
+    {
+      "name": "reminder_course_manage_title",
+      "value": "Term Course Reminders"
+    },
+    {
+      "name": "reminder_course_manage_fmt",
+      "value": "%d/%d courses · %d active"
+    },
+    {
+      "name": "reminder_lv_course_title",
+      "value": "Schedule Live View (SCHEDULE)"
+    },
+    {
+      "name": "reminder_lv_course_desc",
+      "value": "Show class countdown & progress in status capsule and lock screen"
+    },
+    {
+      "name": "reminder_lv_lib_title",
+      "value": "Library Seat Live View"
+    },
+    {
+      "name": "reminder_lv_lib_desc",
+      "value": "Display seat check-in countdown and study progress capsule"
+    },
+    {
+      "name": "reminder_lv_auto_title",
+      "value": "Auto Refresh Live View on Launch"
+    },
+    {
+      "name": "reminder_lv_auto_desc",
+      "value": "Automatically refresh active class or booking live view on open"
+    },
+    {
+      "name": "reminder_lv_start_btn",
+      "value": "Start Live View"
+    },
+    {
+      "name": "reminder_lv_update_btn",
+      "value": "Refresh Live View"
+    },
+    {
+      "name": "reminder_lv_stop_btn",
+      "value": "Stop Live View"
+    },
+    {
+      "name": "reminder_notice_ann_title",
+      "value": "Followed Announcement Alerts"
+    },
+    {
+      "name": "reminder_notice_ann_desc",
+      "value": "Notify when followed departments post new announcements (off by default)"
+    },
+    {
+      "name": "reminder_notice_urgent_title",
+      "value": "Urgent Campus Notice Alerts"
+    },
+    {
+      "name": "reminder_notice_urgent_desc",
+      "value": "Send immediate local notification for urgent campus notices"
+    },
+    {
+      "name": "reminder_notice_sources_title",
+      "value": "Manage Followed Sources"
+    },
+    {
+      "name": "reminder_notice_sources_fmt",
+      "value": "%d/%d followed"
+    },
+    {
+      "name": "reminder_notice_all_title",
+      "value": "View All Announcements"
+    },
+    {
+      "name": "reminder_notice_sys_title",
+      "value": "System Notification Settings"
+    },
+    {
+      "name": "reminder_notice_test_btn",
+      "value": "Send Test Notification"
+    },
+    {
+      "name": "reminder_action_close",
+      "value": "Dismiss"
+    },
+    {
+      "name": "reminder_action_snooze",
+      "value": "Snooze 5m"
+    }
+  ]
+}

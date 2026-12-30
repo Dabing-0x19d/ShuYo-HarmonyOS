@@ -1,0 +1,76 @@
+{
+  "routerMap": [
+    {
+      "name": "settings",
+      "pageSourceFile": "src/main/ets/pages/SettingsDestination.ets",
+      "buildFunction": "SettingsDestinationBuilder",
+      "data": {
+        "description": "应用设置、校园身份与主题沉浸光感页"
+      }
+    },
+    {
+      "name": "classroom",
+      "pageSourceFile": "src/main/ets/pages/ClassroomDestination.ets",
+      "buildFunction": "ClassroomDestinationBuilder",
+      "data": {
+        "description": "上海大学实时空教室查询页"
+      }
+    },
+    {
+      "name": "announcements",
+      "pageSourceFile": "src/main/ets/pages/AnnouncementsDestination.ets",
+      "buildFunction": "AnnouncementsDestinationBuilder",
+      "data": {
+        "description": "上海大学官网与学院通知公告页"
+      }
+    },
+    {
+      "name": "library",
+      "pageSourceFile": "src/main/ets/pages/LibraryDestination.ets",
+      "buildFunction": "LibraryDestinationBuilder",
+      "data": {
+        "description": "图书馆座位预约与我的预约页"
+      }
+    },
+    {
+      "name": "campus_map",
+      "pageSourceFile": "src/main/ets/pages/CampusMapCalendarDestination.ets",
+      "buildFunction": "CampusMapCalendarDestinationBuilder",
+      "data": {
+        "description": "上海大学校园地图与地标查询页"
+      }
+    },
+    {
+      "name": "academic_calendar",
+      "pageSourceFile": "src/main/ets/pages/AcademicCalendarDestination.ets",
+      "buildFunction": "AcademicCalendarDestinationBuilder",
+      "data": {
+        "description": "本科生院官方教学校历页"
+      }
+    },
+    {
+      "name": "schedule_share",
+      "pageSourceFile": "src/main/ets/pages/ScheduleShareDestination.ets",
+      "buildFunction": "ScheduleShareDestinationBuilder",
+      "data": {
+        "description": "课表分享码、共同空档对比与自定义加课页"
+      }
+    },
+    {
+      "name": "shuyo_content",
+      "pageSourceFile": "src/main/ets/pages/ShuYoContentDestination.ets",
+      "buildFunction": "ShuYoContentDestinationBuilder",
+      "data": {
+        "description": "SHU友系统通知与使用提示页"
+      }
+    },
+    {
+      "name": "login",
+      "pageSourceFile": "src/main/ets/pages/LoginDestination.ets",
+      "buildFunction": "LoginDestinationBuilder",
+      "data": {
+        "description": "上海大学统一身份认证登录页"
+      }
+    }
+  ]
+}

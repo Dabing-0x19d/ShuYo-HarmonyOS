@@ -1,5 +1,7 @@
 # ShuYo for HarmonyOS
 
+> **Course Code**: `1SS1090002` | **Course Name**: 多模态大模型理论与实践 (Theory and Practice of Multimodal Large Models)
+
 [简体中文](README.md) | English
 
 [![Upstream](https://img.shields.io/badge/upstream-shuosc%2FShuYo-1668DC)](https://github.com/shuosc/ShuYo)

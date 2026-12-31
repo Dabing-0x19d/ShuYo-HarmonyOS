@@ -1,5 +1,7 @@
 # ShuYo for HarmonyOS
 
+> **课程编号**：`1SS1090002` ｜ **课程名称**：多模态大模型理论与实践
+
 简体中文 | [English](README_EN.md)
 
 [![Upstream](https://img.shields.io/badge/upstream-shuosc%2FShuYo-1668DC)](https://github.com/shuosc/ShuYo)
